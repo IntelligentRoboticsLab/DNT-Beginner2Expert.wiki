@@ -1,0 +1,1 @@
+This page explains how to work with ubuntu.
