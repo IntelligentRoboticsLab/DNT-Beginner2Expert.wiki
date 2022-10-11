@@ -1,8 +1,8 @@
 * [Home](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/)
 * [Operating System (Ubuntu)](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/How-to-work-with-Ubuntu)
 * [Python](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Programming-in-python)
-  * Basic programming
-  * Applied Programming
+  * Basic programming concepts
+  * Applied programming
   * Computer Vision
 * [Robot usage](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/How-to-use-the-NAOv6-robot) 
 * [Rules](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/What-are-the-Robocup-rules%3F)
