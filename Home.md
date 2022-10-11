@@ -11,7 +11,7 @@ The guide is built up in sections, starting from the basics of using Ubuntu up u
 The Dutch Nao Team (DNT) is a student team of the University of Amsterdam consisting of computer science students and artificial intelligence students, both Bachelor and Master, supported by a senior staff member, Arnoud Visser. It was founded in 2010 and competes in the Standard Platform League (SPL); a robot football league, in which all teams compete with identical nao robots to play football fully autonomously. The league was started to incentivize the development in robot science. Its current goal is to play against the human world champion in 2050. In the Standard Platform League, all teams use identical robots, which shifts the to software development rather than hardware development. The robots are non-player controlled, and have to be able to play football by themselves. This includes seeing the ball, locating itself and making decisions on how to play next, as well as communicating with teammates.
 
 <div style="float:left;margin:0 10px 10px 0" markdown="1">
-    | ![The Team!](https://www.dutchnaoteam.nl/wp-content/uploads/2022/06/DNT_TEAM_Logos-scaled.jpg) |
+    ![The Team!](https://www.dutchnaoteam.nl/wp-content/uploads/2022/06/DNT_TEAM_Logos-scaled.jpg)
 </div>
 
 The Dutch Nao Team debuted in the Standard Platform League (SPL) competition at the German Open 2010. Since their founding, the Dutch Nao
