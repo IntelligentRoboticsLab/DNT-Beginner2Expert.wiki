@@ -1,4 +1,4 @@
-* [Home](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/)
+* [Introduction](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/)
 * OS (Ubuntu)
 * Python
   * Basic programming
