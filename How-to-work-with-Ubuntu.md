@@ -1,5 +1,5 @@
-This page explains how to work with ubuntu.
+# Introduction
+This section explains how to use the tools provided by Ubuntu OS to use the DNT framework.
 
-<img style="float: right;" width="600" src="https://www.dutchnaoteam.nl/wp-content/uploads/2022/06/DNT_TEAM_Logos-scaled.jpg">
-
-Continue markdown text...
+# What is Ubuntu?
+Ubuntu is a Linux distribution developed by Canonical. It is an operating system based on the linux kernel. The function of an operating system is as an interface between a computer user and its hardware. It manages things like memory management, process management and controlling peripheral devices such as disk drives and printers.
