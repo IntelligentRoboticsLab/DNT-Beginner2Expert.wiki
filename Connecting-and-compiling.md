@@ -21,4 +21,9 @@ If you compiled a target before, you can compile it from any subdirectory of the
 If you encounter any issues running robocopy:
 - Check if you can compile the code locally.
 - Make sure the nao has been switched to DNT from naoqi.
-- Make sure the robot has been installed (install_robot in util/scripts)
+- If robot is unreachable on their own name, try `nao@nao.local` and to fix this simply install the robot.
+  1. In `utill/scripts: ./install robot <robot>.local`, after this robot will reboot 
+  2. Robocopy to installed robot 
+  3. Reboot robot
+
+
