@@ -1,5 +1,5 @@
 # Introduction
-This section explains how to use basic command line commands, what a PATH is and some of the associated terminology.
+This section explains how to use basic command line commands, a little about ownership and what a PATH is, how to install new packages, how to use git and some of the associated terminology.
 
 ## What is Ubuntu?
 Ubuntu is a Linux distribution developed by Canonical. It is an operating system based on the linux kernel, a descendent of one of the early operating systems, called Unix. The function of an operating system is as an interface between a computer user and its hardware. It manages things like memory management, process management and controlling peripheral devices such as disk drives and printers. In the rest of the guide we assume that you are using Ubuntu.
@@ -66,10 +66,12 @@ An executable file can be executed from the command line by entering the path to
 
 To set an environment variable you can use the command ```export```, for example the command ```export EDITOR=/usr/bin/vim```, will set the EDITOR environment variable to be ```/user/bin/vim```. To add another path to your PATH you could use the command ```export PATH="/path/to/dir:$PATH"```. However you will notice that upon closing the shell this change will be forgotten. To make sure this environment variable changes permanently, you can add the command ```export PATH="/path/to/dir:$PATH"``` to the file ```~/.bashrc``` which is a script (a file containing consecutive commands to be executed) that is executed every time a new shell session is started (every time you open the terminal). The easiest way to quickly edit a file is by using nano, which is a basic terminal editor installed by default. When using nano you can navigate using the arrow keys, make the changes you want to make and then save and exit, with the keybinding Ctrl-X and choosing to save the modified buffer.
 
-# IDE (Integrated Development Environment)
+
+# Package manager
+## IDE (Integrated Development Environment)
 When editing code, you want to have some more features then a simple terminal editor like nano provides, features like syntax highlighting, autocomplete or tools for debugging. This is what an IDE, short for Integrated Development Environment provides. There are many IDEs you could use, but we suggest using [Visual Studio Code](https://code.visualstudio.com/).
 
-## Package manager
+## Installing and updating packages
 There are several ways for installing new tools like vscode. A package contains all the necessary files, meta-data, and instructions to implement a particular functionality or software application. Debian package files typically have the extension .deb, and usually exist in repositories which are collections of packages found online. Packages are normally in a pre-compiled binary format; thus installation is quick and requires no compiling of software.
 
 Many packages use dependencies. Dependencies are additional packages required by the principal package in order to function properly. For example, the speech synthesis package festival depends upon the package alsa-utils, which is a package supplying the ALSA sound library tools needed for audio playback. In order for festival to function, it and all of its dependencies must be installed. This is what the package manager manages for you, Ubuntu's package manager is the Advanced Packaging Tool (APT). For most tools there will be a package available in one of the repositories that APT uses and you can simply install that tool by using the apt command line tool (you need to execute this command as the superuser) ```sudo apt install PACKAGE_NAME```. You can remove that tool again with the command ```sudo apt remove PACKAGE_NAME```.
@@ -79,6 +81,7 @@ You can also install newer versions of tools you have already installed. APT use
 Sometimes it might be the case that a package is not available or you want a newer version of the package than is currently available. In this case you might be provided a .deb file containing the package you want to install. For example for installing the newest version you can install a .deb file from the website. You can then install this package with the command ```sudo apt install PATH_TO_DOWNLOADED_DEB_FILE```. Once you have installed vscode, you can open it from the application menu, or you can open a file from the terminal using vscode with the command ```code FILENAME```. If you have vscode installed you can install many useful extensions in the extensions tab on the left sidebar.
 
 # GIT
+You are reading this guide on the wikipage for the DNT-Beginner2Expert repository on github. What does github do?
 For more information you can always visit the [docs](https://www.git-scm.com/docs).
 
 ## SSH keys
