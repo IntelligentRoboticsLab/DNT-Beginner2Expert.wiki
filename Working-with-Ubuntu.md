@@ -153,7 +153,9 @@ Sometimes you will be assigned to do a review, this means you will go through th
 ### Cloning a project
 If you want to start working on an existing project, simply clone the project with the command ```git clone <url>```. This initializes the project, you can now simply work on it as you would after initializing the repository yourself. Clone this project into a new directory by copying its ssh URL from menu that appears when you press on the green "code" button on the [repository homepage](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert) and executing the command ```git clone <url>```.
 
-```git clone git@github.com:IntelligentRoboticsLab/DNT-Beginner2Expert.git```
+```
+git clone git@github.com:IntelligentRoboticsLab/DNT-Beginner2Expert.git
+```
 
 After executing this command, you should now have a new directory in your current directory, called DNT-Beginner2Expert. If you move into that directory and execute the ```ls -a``` command, you should see all the files and directories that are present in this repository.
 
