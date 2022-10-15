@@ -21,11 +21,49 @@ To write a simple program in python, first make a new file named "helloworld.py"
 print("hello world!")
 ```
 
-You can now run this program by executing the command ```python3 helloworld.py```. You should see that the program prints "Hello world!" to the console. That is it, you wrote your first program. We will go into what this program did exactly in a moment.
+You can now run this program by executing the following command.
+
+```
+python3 helloworld.py
+```
+
+You should see that the program prints "Hello world!" to the console. That is it, you wrote your first program. We will go into what this program did exactly in a moment.
 
 ## Jupyter notebook
 You have just seen how to write a simple python program. Instead of taking you through all the concepts like this, just through text in this guide, we will be using [jupyter notebooks](https://jupyter.org/) from now on. These provide a more interactive way of explaining what exactly is happening in the code. When later developing python code by yourself however, you will usually write the code in python files and execute those just as in the example above.
 
-Before trying to install jupyter notebook, first check if it already installed with the command ```jupyter notebook --version```. To install jupyter notebook, you will first need the python package manager for python3, pip3. Install pip3 by running the command ```sudo apt install python3-pip```. Now you can use pip3 to install jupyter notebook with the command ```pip3 install notebook```, pip3 will also install the necessary dependencies. Check if the installation was successful with the command ```jupyter notebook --version```.
+### Setting up jupyter notebook
+Before trying to install jupyter notebook, first check if it already installed with the command:
+
+```
+jupyter notebook --version
+```
+
+To install jupyter notebook, you will first need the python package manager for python3, pip3. Install pip3 by running the command:
+
+```
+sudo apt install python3-pip
+```
+
+Now you can use pip3 to install jupyter notebook with the command:
+
+```
+pip3 install notebook
+```
+
+Pip3 will also install the necessary dependencies. Check if the installation was successful with the following command.
+
+```
+jupyter notebook --version
+```
+
+### Running a jupyter notebook
+In the previous chapter [Working with ubuntu](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu), you cloned this repository. If you go into this repository you can now run the following command.
+
+```
+jupyter notebook ./python_tutorials
+```
+
+This will start the jupyter notebook server in the ```python_tutorials``` directory, where the files are stored for this chapter of the guide. When you run this command it should open the interactive environment in the browser where you have an overview of the folders that contain all the files you will need this chapter.
 
 # Additional sources
