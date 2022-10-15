@@ -64,6 +64,10 @@ For executing a file it might be necessary to change these permissions, such tha
 # PATH
 An executable file can be executed from the command line by entering the path to that file. All commands you have entered so far are such executable files and can be found in ```/bin```. Check this for yourself (More information on the filesystem hierarchy can be found [here](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)). When executing how does your shell know what commands to execute? When executing a command, the shell will look into all directories on your PATH, if it can find the command you are executing. If it cannot not find the command, the command will fail. PATH is called environment variable. What directories are contained in your path can be found out by executing the command ```echo $PATH```. To set an environment variable you can use the command ```export```, for example the command ```export EDITOR=/usr/bin/vim```, will set the EDITOR environment variable to be ```/user/bin/vim```. To add another path to your PATH you could use the command ```export PATH="/path/to/dir:$PATH"```. However you will notice that upon closing the shell this change will be forgotten. To make sure this environment variable changes permanently, you can add the command ```export PATH="/path/to/dir:$PATH"``` to the file ```~/.bashrc``` which is a script (a file containing consecutive commands to be executed) that is executed every time a new shell session is started (every time you open the terminal). The easiest way to quickly edit a file is by using nano, which is a basic terminal editor installed by default. When using nano you can navigate using the arrow keys, make the changes you want to make and then save and exit, with the keybinding Ctrl-X and choosing to save the modified buffer.
 
-# IDE
+# IDE (Integrated Development Environment)
+When editing code, you want to have some more features then a simple terminal editor like nano provides, features like syntax highlighting, autocomplete or tools for debugging. This is what an IDE, short for Integrated Development Environment provides. There are many IDEs you could use, but we suggest using [Visual Studio Code](https://code.visualstudio.com/).
+
+## Package manager
+There are several ways for installing new tools like vscode.
 
 # GIT
