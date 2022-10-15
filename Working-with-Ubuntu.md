@@ -66,7 +66,6 @@ An executable file can be executed from the command line by entering the path to
 
 To set an environment variable you can use the command ```export```, for example the command ```export EDITOR=/usr/bin/vim```, will set the EDITOR environment variable to be ```/user/bin/vim```. To add another path to your PATH you could use the command ```export PATH="/path/to/dir:$PATH"```. However you will notice that upon closing the shell this change will be forgotten. To make sure this environment variable changes permanently, you can add the command ```export PATH="/path/to/dir:$PATH"``` to the file ```~/.bashrc``` which is a script (a file containing consecutive commands to be executed) that is executed every time a new shell session is started (every time you open the terminal). The easiest way to quickly edit a file is by using nano, which is a basic terminal editor installed by default. When using nano you can navigate using the arrow keys, make the changes you want to make and then save and exit, with the keybinding Ctrl-X and choosing to save the modified buffer.
 
-
 # Package manager
 ## IDE (Integrated Development Environment)
 When editing code, you want to have some more features then a simple terminal editor like nano provides, features like syntax highlighting, autocomplete or tools for debugging. This is what an IDE, short for Integrated Development Environment provides. There are many IDEs you could use, but we suggest using [Visual Studio Code](https://code.visualstudio.com/).
@@ -81,7 +80,10 @@ You can also install newer versions of tools you have already installed. APT use
 Sometimes it might be the case that a package is not available or you want a newer version of the package than is currently available. In this case you might be provided a .deb file containing the package you want to install. For example for installing the newest version you can install a .deb file from the website. You can then install this package with the command ```sudo apt install PATH_TO_DOWNLOADED_DEB_FILE```. Once you have installed vscode, you can open it from the application menu, or you can open a file from the terminal using vscode with the command ```code FILENAME```. If you have vscode installed you can install many useful extensions in the extensions tab on the left sidebar.
 
 # GIT
-You are reading this guide on the wikipage for the DNT-Beginner2Expert repository on github. What does github do?
+You are reading this guide on the wikipage for the DNT-Beginner2Expert repository on github. What does git do exactly? Git is an
 For more information you can always visit the [docs](https://www.git-scm.com/docs).
 
-## SSH keys
+## Setting up git
+### SSH keys
+
+## Using git
