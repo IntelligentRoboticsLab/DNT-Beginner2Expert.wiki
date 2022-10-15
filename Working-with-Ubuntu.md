@@ -62,7 +62,7 @@ The following 9 characters describe who is allowed to manipulate that file in wh
 For executing a file it might be necessary to change these permissions, such that you are allowed to execute the file, this can be done with the command ```chmod```, usually ```chmod u+x```.
 
 # PATH
-An executable file can be executed from the command line by entering the path to that file. All commands you have entered so far are such executable files and can be found in ```/bin```. Check this for yourself (More information on the filesystem hierarchy can be found [here](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)). When executing how does your shell know what commands to execute? When executing a command, the shell will look into all directories on your PATH, if it can find the command you are executing. If it cannot not find the command, the command will fail. PATH is called environment variable. What directories are contained in your path can be found out by executing the command ```echo $PATH```, which prints the content of the environment variable ```PATH```.
+An executable file can be executed from the command line by entering the path to that file. All basic commands you have entered so far are such executable files and can be found in ```/bin```. Check this for yourself (More information on the filesystem hierarchy can be found [here](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)). When executing how does your shell know what commands to execute? When executing a command, the shell will look into all directories on your PATH, if it can find the command you are executing. If it cannot not find the command, the command will fail. PATH is called environment variable. What directories are contained in your path can be found out by executing the command ```echo $PATH```, which prints the content of the environment variable ```PATH```.
 
 To set an environment variable you can use the command ```export```, for example the command ```export EDITOR=/usr/bin/vim```, will set the EDITOR environment variable to be ```/user/bin/vim```. To add another path to your PATH you could use the command ```export PATH="/path/to/dir:$PATH"```. However you will notice that upon closing the shell this change will be forgotten. To make sure this environment variable changes permanently, you can add the command ```export PATH="/path/to/dir:$PATH"``` to the file ```~/.bashrc``` which is a script (a file containing consecutive commands to be executed) that is executed every time a new shell session is started (every time you open the terminal). The easiest way to quickly edit a file is by using nano, which is a basic terminal editor installed by default. When using nano you can navigate using the arrow keys, make the changes you want to make and then save and exit, with the keybinding Ctrl-X and choosing to save the modified buffer.
 
@@ -80,10 +80,19 @@ You can also install newer versions of tools you have already installed. APT use
 Sometimes it might be the case that a package is not available or you want a newer version of the package than is currently available. In this case you might be provided a .deb file containing the package you want to install. For example for installing the newest version you can install a .deb file from the website. You can then install this package with the command ```sudo apt install PATH_TO_DOWNLOADED_DEB_FILE```. Once you have installed vscode, you can open it from the application menu, or you can open a file from the terminal using vscode with the command ```code FILENAME```. If you have vscode installed you can install many useful extensions in the extensions tab on the left sidebar.
 
 # GIT
-You are reading this guide on the wikipage for the DNT-Beginner2Expert repository on github. What does git do exactly? Git is an
-For more information you can always visit the [docs](https://www.git-scm.com/docs).
+You are reading this guide on the wikipage for the DNT-Beginner2Expert repository on github. What does git do exactly? Git is a version control system, which means it keeps track of your files and any changes you make to them. We use git to keep track of changes in our code and you will need to use git when moving on to the next step in this guide. In this section we will give a short overview of how git works and how you can use git, for more information you can always visit the [docs](https://www.git-scm.com/docs). Before we continue you need to set up git.
 
 ## Setting up git
+If you are reading this, that means you already have a git account with access to this repository. The next step is to install the git package on your system, you can do this by running to command ```sudo apt install git```. After you have installed the git package, we need to set up the SSH keys, that are used to verify that you have permission to access this repository. This access is restricted to make sure not just anyone can access/change the code in the repository.
+
 ### SSH keys
+To verify that it is actually you accessing a repository git uses SSH keys based on the (public-key cryptography)[https://en.wikipedia.org/wiki/Public-key_cryptography]. The SSH key system consists of two keys, a public and a private key pair. You can generate such a keypair by using the command ```ssh-keygen -t ed25519 -C "your_email@example.com"```. You will be asked a series of questions and you simply choose the default options by pressing enter. This will generate two keys in the directory ```~/.ssh```. The first key will be named ```id_ed25519``` and is called the private key, never share this key! The second key will be named ```id_ed25519.pub```, this is the public key, it is safe to share this key. The fundamental idea in public-key cryptography is that you can prove that it is you that created the public key. This way, if git knows that a certain public key is linked to a certain account with access to a repository, if you can prove that you are the one that created the public key, git knows that you are thus allowed access to that repository.
 
 ## Using git
+external repo
+new repo
+useful commands
+adding
+committing
+pushing
+merging
