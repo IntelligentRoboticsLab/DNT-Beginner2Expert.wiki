@@ -1,8 +1,6 @@
-This page explains how to program in python.
+This page explains how to program in python and use jupyter notebooks.
 
-expliciet vragen of het al geinstalleerd is --help en --version toelichten
-
-gamecontroller guide
+Explicitly ask if it as already installed
 
 difference jupyter and normal
 
