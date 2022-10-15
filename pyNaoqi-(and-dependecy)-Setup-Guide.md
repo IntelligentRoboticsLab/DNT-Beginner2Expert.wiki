@@ -10,6 +10,12 @@ If anything in this guide seems outdated, you can check the documentation [here]
 
 If the link doesn't work, ask a member of the team.
 
+## Python 2.7
+Install python2 using
+```
+sudo apt install python2
+```
+
 ## Setting Environment Variables
 * PYTHONPATH: link to pynaoqi folder
 * LD_LIBRARY_PATH: Same as PYTHONPATH
@@ -26,12 +32,6 @@ code ~/.bashrc  # Open in Visual Studio Code
 or
 
 atom ~/.bashrc  # Open in Atom
-```
-
-## Python 2.7
-Install python2 using
-```
-sudo apt install python2
 ```
 
 Add these two lines at the bottom of the file
