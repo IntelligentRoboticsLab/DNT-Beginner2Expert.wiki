@@ -79,5 +79,6 @@ You can also install newer versions of tools you have already installed. APT use
 Sometimes it might be the case that a package is not available or you want a newer version of the package than is currently available. In this case you might be provided a .deb file containing the package you want to install. For example for installing the newest version you can install a .deb file from the website. You can then install this package with the command ```sudo apt install PATH_TO_DOWNLOADED_DEB_FILE```. Once you have installed vscode, you can open it from the application menu, or you can open a file from the terminal using vscode with the command ```code FILENAME```. If you have vscode installed you can install many useful extensions in the extensions tab on the left sidebar.
 
 # GIT
+For more information you can always visit the [docs](https://www.git-scm.com/docs).
 
 ## SSH keys
