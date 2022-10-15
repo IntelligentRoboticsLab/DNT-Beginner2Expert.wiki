@@ -90,7 +90,7 @@ To verify that it is actually you accessing a repository git uses SSH keys based
 
 Public-key cryptography is based on one-way functions, functions for which it is easy to compute the output given a certain input, but for which it is infeasible to compute the input to that function given it's output within a certain time. These functions are used in a certain way that they guarantee that a ciphertext that is encrypted using the public key can only be decrypted (in a feasible amount of time) by someone that has access to the corresponding private key. Git can use this by encrypting a certain text using the public key corresponding to a certain account. If you are able to decrypt that ciphertext and return the original text, you have proved that you are the owner of that account (or at least associated with it in some way). If you want to learn more about how this is done, take a look at the [Diffie-Hellman key exhange](https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange).
 
-To complete this protocol, git thus needs to know the public key, you can provide git with the public key by adding it to your account under your account settings.
+To complete this protocol, git thus needs to know the public key, you can provide git with the public key by adding it to your account under your account settings in the "SSH and GPG keys" tab. There you can simply click on "New SSH key" 
 
 ## Using git
 external repo
