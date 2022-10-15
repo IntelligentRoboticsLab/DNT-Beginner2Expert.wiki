@@ -1,4 +1,4 @@
-Welcome to the DNT-Beginner2Expert guide!
+Welcome to the DNT-Beginner2Expert guide. If you have any feedback or topics you would like to see discussed please let us know via the dedicated slack channel!
 
 # Introduction
 This guide will teach you the fundamentals you need to work with the NAOv6 robots and the framework we use to operate the robots. Suitable for beginner to intermediate programmers. This guide is written by Fyor Klein Gunnewiek and Jakob Kaiser, based on the work of many before us, with special thanks to Caitlin Lagrand.
