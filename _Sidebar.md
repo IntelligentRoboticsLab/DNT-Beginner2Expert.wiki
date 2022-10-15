@@ -1,5 +1,5 @@
 * [Home](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/)
-* [Wokring with Ubuntu](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/How-to-work-with-Ubuntu)
+* [Working with Ubuntu](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu)
 * [Python](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Programming-in-python)
   * Basic programming concepts
   * Applied programming
