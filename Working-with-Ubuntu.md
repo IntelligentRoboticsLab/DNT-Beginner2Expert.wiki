@@ -98,7 +98,9 @@ After you have installed the git package, we need to set up the SSH keys, that a
 ### SSH keys
 To verify that it is actually you accessing a repository git uses SSH keys based on the [public-key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography). The SSH key system consists of two keys, a public and a private key pair. You can generate such a keypair by using the following command.
 
-```ssh-keygen -t ed25519 -C "<your-email-address>"```
+```
+ssh-keygen -t ed25519 -C "<your-email-address>"
+```
 
 You will be asked a series of questions and you simply choose the default options by pressing enter. This will generate two keys in the directory ```~/.ssh```. The first key will be named ```id_ed25519``` and is called the private key, never share this key! The second key will be named ```id_ed25519.pub```, this is the public key, it is safe to share this key. The fundamental idea in public-key cryptography is that you can prove that it is you that created the public key. This way, if git knows that a certain public key is linked to a certain account with access to a repository, if you can prove that you are the one that created the public key, git knows that you are thus allowed access to that repository.
 
@@ -122,18 +124,60 @@ You should now be able to use git to access this repository or make new reposito
 You can initialize a new git repository by locally making a new directory and the running the command ```git init```. This will create a .git directory in your repository, which git uses to store information about your repository. If you want to see this directory you need to use the ```-a``` flag with the command ```ls```, which indicates you want to see all files, including hidden files (files/directories that have a name starting with a).
 
 ### Branches
-Now execute the ```git status``` command. You will see several things, the first is 'on branch master'. So what does this mean? When working on the same project with multiple people, it is useful to have different branches. Often a project has a main or master branch which contains the current state of the project. When a new feature is to be added to that project a new branch can be made, branching away from master. All changes made will now be stored in that branch. A new branch can be made with the command ```git checkout -b <branch-name>```. To list all local branches you can use the command ```git branch``` (what the difference is between local branches and remote branches will be clarified in the next section). To switch branches you can use the command ```git checkout <branch-name>```. Later once the feature has been completed and it is verified everything works as it should, the branch can be merged back into the master/main branch, adding all the new changes. By using branches, different people can working on different features at the same time without having conflicts while working in the same files again.
+Now execute the
+
+```
+git status
+```
+
+command. You will see several things, the first is 'on branch master'. So what does this mean? When working on the same project with multiple people, it is useful to have different branches. Often a project has a main or master branch which contains the current state of the project. When a new feature is to be added to that project a new branch can be made, branching away from master. All changes made will now be stored in that branch. A new branch can be made with the command
+
+```
+git checkout -b <branch-name>
+```
+ 
+To list all local branches you can use the command ```git branch``` (what the difference is between local branches and remote branches will be clarified in the next section). To switch branches you can use the command ```git checkout <branch-name>```. Later once the feature has been completed and it is verified everything works as it should, the branch can be merged back into the master/main branch, adding all the new changes. By using branches, different people can working on different features at the same time without having conflicts while working in the same files again.
 
 ### Storing changes locally
 After ```git status``` command in the previous step, the next thing you saw was "No commits yet". This 
 Git stores changes both locally (on your computer) and remotely (on a remote server). Lets make a change in your local repository by adding a new file. Storing this change remotely is a process with several steps. First run ```git status```. Now you will see the file you added under untracked changes.
 
-Now you can to execute the command ```git add <filename>```, or instead of adding only specific files you can also use the command ```git add .``` in the root of your project to add all changes. This command adds a change in the working directory to the staging area. It tells Git that you want to include updates to a particular file in the next commit. However, git add doesn't really affect the repository in any significant way—changes are not actually recorded (stored) until you run git commit. If you now run ```git status```, you will see your file under "changes to be committed".
+Now you can to execute the command ```git add <filename>```, or instead of adding only specific files you can also use the following command in the root of your project to add all changes.
 
-So what is a commit? You want to store the progress you make when implementing a feature in small steps. This way if you make mistakes, you can revert those mistakes and go back to a certain state in the project instead of having to revert all changes. Commits are small intermediate steps, make a habit of committing code often, because when you make a commit this will actually store the changes you made in the staging area locally. After running the ```git add``` command, run the ```git commit -m "<message-describing-your-change>"``` to store the change on your branch locally.
+```
+git add .
+```
+
+This command adds a change in the working directory to the staging area. It tells Git that you want to include updates to a particular file in the next commit. However, git add doesn't really affect the repository in any significant way—changes are not actually recorded (stored) until you run git commit. If you now run ```git status```, you will see your file under "changes to be committed".
+
+So what is a commit? You want to store the progress you make when implementing a feature in small steps. This way if you make mistakes, you can revert those mistakes and go back to a certain state in the project instead of having to revert all changes. Commits are small intermediate steps, make a habit of committing code often, because when you make a commit this will actually store the changes you made in the staging area locally. After running the ```git add``` command, run the
+
+```
+git commit -m "<message-describing-your-change>"
+```
+
+to store the change on your branch locally.
 
 ### Storing changes remotely
-Changes thus far are only stored locally. The command ```git push``` pushes the local changes to the remote server, but when setting up a new repository Git first needs to know to what remote repository you want to push your changes and what remote branch you want to push your local branch's changes to. You can create a new remote repository to push your changes to on the github [homepage](https://github.com/). You can give the repository a name and some additional settings that will be clarified for later. For now simply choose the default settings and click on "create repository". You can now add the remote repository with the command ```git remote add origin <url>```, you can copy the URL from the homepage of that repository. This remote will now have the name "origin". If you try the command ```git push``` now, you will get the message: "The current branch <branch-name> has no upstream branch.". This is git telling you it does not know to what remote branch you want to push your changes. The full format of the git push command is ```git push <remote-name> <local-branch-name>:<remote-branch-name>```. This will automatically make the new remote branch if it does not exist. If you leave away these specifications git will assume that the local branch name is equal to the remote branch name. However, you might not want to specify which branch you push to on every command, assuming your local branch always pushes to the remote branch with the same name, which is usually the case. Therefore you can set an "upstream branch" to which your branch pushes on default, this can be done using the command ```git push --set-upstream <remote-name> <local-branch-name>:<remote-branch-name>``` or ```git push -u <remote-name> <local-branch-name>:<remote-branch-name>```. Since the remote branch name is usually the same as the local branch name you can also use the command ```git push -u <remote-name> <local-branch-name>```, where git will assume the remote branch you are pushing to has the same name as your local branch. After specifying an upstream branch, you can simply run the command ```git push``` and git will push the changes from that branch to the remote upstream branch.
+Changes thus far are only stored locally. The command ```git push``` pushes the local changes to the remote server, but when setting up a new repository Git first needs to know to what remote repository you want to push your changes and what remote branch you want to push your local branch's changes to. You can create a new remote repository to push your changes to on the github [homepage](https://github.com/). You can give the repository a name and some additional settings that will be clarified for later. For now simply choose the default settings and click on "create repository". You can now add the remote repository with the command
+
+```
+git remote add origin <url>
+```
+
+, you can copy the URL from the homepage of that repository. This remote will now have the name "origin". If you try the command ```git push``` now, you will get the message: "The current branch <branch-name> has no upstream branch.". This is git telling you it does not know to what remote branch you want to push your changes. The full format of the git push command is ```git push <remote-name> <local-branch-name>:<remote-branch-name>```. This will automatically make the new remote branch if it does not exist. If you leave away these specifications git will assume that the local branch name is equal to the remote branch name. However, you might not want to specify which branch you push to on every command, assuming your local branch always pushes to the remote branch with the same name, which is usually the case. Therefore you can set an "upstream branch" to which your branch pushes on default, this can be done using the command ```git push --set-upstream <remote-name> <local-branch-name>:<remote-branch-name>``` or ```git push -u <remote-name> <local-branch-name>:<remote-branch-name>```. Since the remote branch name is usually the same as the local branch name you can also use the command
+
+```
+git push -u <remote-name> <local-branch-name>
+```
+
+, where git will assume the remote branch you are pushing to has the same name as your local branch. After specifying an upstream branch, you can simply run the command
+
+```
+git push
+```
+
+and git will push the changes from that branch to the remote upstream branch.
 
 ### Merging
 At a certain point you will want to merge your branches, probably you will want to merge a branch into the main/master branch. This is something that can be done by creating a pull request. You can make a new pull request by navigating to the "Pull requests" tab in the menu of your repository. Here you can press "New pull request". In the menu that follows you can select which branch you want to merge into which other branch. Next you can press create pull request and add a comment to describe the changes you have made. Here you can also assign other members as reviewers. This is necessary, because usually a repository is set up in such a way that no changes are allowed to be made to the master/main branch unless enough people have reviewed that code (checked if it works properly). We do this to make sure that no bugs are ever pushed to the master/main branch. Finally after assigning another member to do a review (they will get a mail notifying them), you can press "Create pull request". After receiving two approvals it will become possible to finally merge your changes to the master/main branch.
@@ -143,7 +187,25 @@ A merge conflict happens when you are merging into a branch and git does not aut
 
 I will now shortly describe a situation in which this scenario can occur. Lets say Alice and Bob both branch away from the master/main, and edit the same file. Alice merges her branch into master/main first and has no problems, her changes to that file are merged into the master/main branch. Next, Bob tries to merge his branch with master/main, but a problem occurs. Git does not know whether it should take the changes Alice made to the file or the changes Bob made to the file in the resulting merge of these two branches. This is called a merge conflict. To solve the merge conflict it is necessary for either Bob are Alice to tell git what changes are to be approved.
 
-Ideally you do not want to create a merge conflict on the master/main branch. So before creating a new pull request it is best practice to first pull the master/main branch on your own branch, this can be done by first making sure you are on your own branch (you can always check this using ```git status```) and then using the command ```git fetch <remote-name>```, this will update all local branches to their counterparts on the remote server. Now you can use the command ```git merge <master/main>``` to merge any changes made on the master branch in your branch. Now you can fix the merge conflict there, and then create a pull request for the final merged branch, preventing merge requests on the master/main branch. Instead of running ```git fetch``` and ```git merge``` you can also run the command ```git pull <remote-name> <master/main>```. Under the hood it will do something very similar to writing out the two commands explicitly.
+Ideally you do not want to create a merge conflict on the master/main branch. So before creating a new pull request it is best practice to first pull the master/main branch on your own branch, this can be done by first making sure you are on your own branch (you can always check this using ```git status```) and then using the command
+
+```
+git fetch <remote-name>
+```
+
+, this will update all local branches to their counterparts on the remote server. Now you can use the command
+
+```
+git merge <master/main>
+```
+
+to merge any changes made on the master branch in your branch. Now you can fix the merge conflict there, and then create a pull request for the final merged branch, preventing merge requests on the master/main branch. Instead of running ```git fetch``` and ```git merge``` you can also run the following command.
+
+```
+git pull <remote-name> <master/main>
+```
+
+Under the hood it will do something very similar to writing out the two commands explicitly.
 
 Note: in this example the remote-name is "origin".
 
