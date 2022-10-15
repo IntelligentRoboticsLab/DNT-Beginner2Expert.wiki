@@ -87,14 +87,36 @@ Tip: do you want to check if a certain package exists or what version it is? Use
 You are reading this guide on the wikipage for the DNT-Beginner2Expert repository on github. What does git do exactly? Git is a version control system, which means it keeps track of your files and any changes you make to them. We use git to keep track of changes in our code and you will need to use git when moving on to the next step in this guide. In this section we will give a short overview of how git works and how you can use git, for more information you can always visit the [docs](https://www.git-scm.com/docs). Before we continue, you need to set up git.
 
 ## Setting up git
-If you are reading this, that means you already have a git account with access to this repository. The next step is to install the git package on your system, you can do this by running to command ```sudo apt install git```. After you have installed the git package, we need to set up the SSH keys, that are used to verify that you have permission to access this repository. This access is restricted to make sure not just anyone can access/change the code in the repository.
+If you are reading this, that means you already have a git account with access to this repository. The next step is to install the git package on your system, you can do this by running the following command.
+
+```
+sudo apt install git
+```
+
+After you have installed the git package, we need to set up the SSH keys, that are used to verify that you have permission to access this repository. This access is restricted to make sure not just anyone can access/change the code in the repository.
 
 ### SSH keys
-To verify that it is actually you accessing a repository git uses SSH keys based on the [public-key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography). The SSH key system consists of two keys, a public and a private key pair. You can generate such a keypair by using the command ```ssh-keygen -t ed25519 -C "<your-email-address>"```. You will be asked a series of questions and you simply choose the default options by pressing enter. This will generate two keys in the directory ```~/.ssh```. The first key will be named ```id_ed25519``` and is called the private key, never share this key! The second key will be named ```id_ed25519.pub```, this is the public key, it is safe to share this key. The fundamental idea in public-key cryptography is that you can prove that it is you that created the public key. This way, if git knows that a certain public key is linked to a certain account with access to a repository, if you can prove that you are the one that created the public key, git knows that you are thus allowed access to that repository.
+To verify that it is actually you accessing a repository git uses SSH keys based on the [public-key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography). The SSH key system consists of two keys, a public and a private key pair. You can generate such a keypair by using the following command.
+
+```ssh-keygen -t ed25519 -C "<your-email-address>"```
+
+You will be asked a series of questions and you simply choose the default options by pressing enter. This will generate two keys in the directory ```~/.ssh```. The first key will be named ```id_ed25519``` and is called the private key, never share this key! The second key will be named ```id_ed25519.pub```, this is the public key, it is safe to share this key. The fundamental idea in public-key cryptography is that you can prove that it is you that created the public key. This way, if git knows that a certain public key is linked to a certain account with access to a repository, if you can prove that you are the one that created the public key, git knows that you are thus allowed access to that repository.
 
 Public-key cryptography is based on one-way functions, functions for which it is easy to compute the output given a certain input, but for which it is infeasible to compute the input to that function given it's output within a certain time. These functions are used in a certain way that they guarantee that a ciphertext that is encrypted using the public key can only be decrypted (in a feasible amount of time) by someone that has access to the corresponding private key. Git can use this system by encrypting a certain text using the public key corresponding to a certain account. If you are able to decrypt that ciphertext and return the original text, you have proved that you are the owner of that account (or at least associated with it in some way). If you want to learn more about how this is done, take a look at the [Diffie-Hellman key exhange](https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange).
 
-To complete this protocol, git thus needs to know the public key, you can provide git with the public key by adding it to your account under your account settings in the "SSH and GPG keys" tab. There you can simply click on "New SSH key" and paste the contents of you public key. Lastly you need to add your private key to your ssh-agent, which will complete the protocol from your side using the private key. You can first make sure the ssh-agent is running with the command ```eval "$(ssh-agent -s)"```, next you can add the key to you ssh-agent with the following command ```ssh-add -K <path-to-your-private-key>```. You should now be able to use git to access this repository or make new repositories yourself.
+To complete this protocol, git thus needs to know the public key, you can provide git with the public key by adding it to your account under your account settings in the "SSH and GPG keys" tab. There you can simply click on "New SSH key" and paste the contents of you public key. Lastly you need to add your private key to your ssh-agent, which will complete the protocol from your side using the private key. You can first make sure the ssh-agent is running with the following command.
+
+```
+eval "$(ssh-agent -s)"
+```
+
+Next you can add the key to you ssh-agent with the following command
+
+```
+ssh-add -K <path-to-your-private-key>
+```
+
+You should now be able to use git to access this repository or make new repositories yourself.
 
 ## Using git
 You can initialize a new git repository by locally making a new directory and the running the command ```git init```. This will create a .git directory in your repository, which git uses to store information about your repository. If you want to see this directory you need to use the ```-a``` flag with the command ```ls```, which indicates you want to see all files, including hidden files (files/directories that have a name starting with a).
