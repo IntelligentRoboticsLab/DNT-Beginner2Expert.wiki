@@ -107,17 +107,18 @@ Now you can to execute the command ```git add <filename>```, or instead of addin
 So what is a commit? You want to store the progress you make when implementing a feature in small steps. This way if you make mistakes, you can revert those mistakes and go back to a certain state in the project instead of having to revert all changes. Commits are small intermediate steps, make a habit of committing code often, because when you make a commit this will actually store the changes you made in the staging area locally. After running the ```git add``` command, run the ```git commit -m "<message-describing-your-change>"``` to store the change on your branch locally.
 
 ### Storing changes remotely
-Changes thus far are only stored locally. The command ```git push``` pushes the local changes to the remote server, but when setting up a new repository Git first needs to know to what remote repository you want to push your changes and what remote branch you want to push your local branch's changes to. You can create a new remote repository to push your changes to on the github [homepage](https://github.com/). You can give the repository a name and some additional settings that will be clarified for later. For now simply choose the default settings and click on "create repository". You can now add the remote repository with the command ```git remote add origin <url>```, you can copy the URL from the homepage of that repository. This remote will now have the name "origin". If you try the command ```git push``` now, you will get the message: "The current branch <branch-name> has no upstream branch.". This is git telling you it does not know to what remote branch you want to push your changes. The full format of the git push command is ```git push <remote-name> <local-branch-name>:<remote-branch-name>```. This will automatically make the new remote branch if it does not exist. If you leave away these specifications git will assume that the local branch name is equal to the remote branch name. However, you might not want to specify which branch you push to on every command, assuming your local branch always pushes to the remote branch with the same name, which is usually the case. Therefore you can set an "upstream branch" to which your branch pushes on default, this can be done using the command ```git push --set-upstream <remote-name> <local-branch-name>:<remote-branch-name>``` or ```git push -u <remote-name> <local-branch-name>:<remote-branch-name>```. Since the remote branch name is usually the same as the local branch name you can also use the command ```git push -u <remote-name> <local-branch-name>```, where git will assume the remote branch your pushing to has the same name as your local branch. After specifying an upstream branch you can simply run the command ```git push``` and git will push the changes from that branch to the remote upstream branch.
+Changes thus far are only stored locally. The command ```git push``` pushes the local changes to the remote server, but when setting up a new repository Git first needs to know to what remote repository you want to push your changes and what remote branch you want to push your local branch's changes to. You can create a new remote repository to push your changes to on the github [homepage](https://github.com/). You can give the repository a name and some additional settings that will be clarified for later. For now simply choose the default settings and click on "create repository". You can now add the remote repository with the command ```git remote add origin <url>```, you can copy the URL from the homepage of that repository. This remote will now have the name "origin". If you try the command ```git push``` now, you will get the message: "The current branch <branch-name> has no upstream branch.". This is git telling you it does not know to what remote branch you want to push your changes. The full format of the git push command is ```git push <remote-name> <local-branch-name>:<remote-branch-name>```. This will automatically make the new remote branch if it does not exist. If you leave away these specifications git will assume that the local branch name is equal to the remote branch name. However, you might not want to specify which branch you push to on every command, assuming your local branch always pushes to the remote branch with the same name, which is usually the case. Therefore you can set an "upstream branch" to which your branch pushes on default, this can be done using the command ```git push --set-upstream <remote-name> <local-branch-name>:<remote-branch-name>``` or ```git push -u <remote-name> <local-branch-name>:<remote-branch-name>```. Since the remote branch name is usually the same as the local branch name you can also use the command ```git push -u <remote-name> <local-branch-name>```, where git will assume the remote branch you are pushing to has the same name as your local branch. After specifying an upstream branch you can simply run the command ```git push``` and git will push the changes from that branch to the remote upstream branch.
 
-merge conflicts
+
 <>-notation
+
+external repo
+
+merging
+merge conflicts
+deleting files from git
+
 .gitignore
 README.md
-external repo
-new repo
+
 useful commands
-adding
-committing
-pushing
-merging
-deleting files from git
