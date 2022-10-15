@@ -1,5 +1,11 @@
 * [Home](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/)
 * [Working with Ubuntu](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu)
+  * [Introduction](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu#introduction)
+  * [Basic commands](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu#basic-commands)
+  * [Ownership](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu#ownership)
+  * [PATH](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu#path)
+  * [Package manager](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu#package-manager)
+  * [GIT](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu#git)
 * [Python](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Programming-in-python)
   * Basic programming concepts
   * Applied programming
