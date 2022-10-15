@@ -148,6 +148,11 @@ Changes from master
 ```
 
 ### Doing a review and approving a pull request
+Sometimes you will be assigned to do a review, this means you will go through the pull request and check it. If you find mistakes you can leave behind comments, only after the code is perfect, you will approve the pull request. You can take part as a reviewer by navigating to the tab "Pull requests" in the navigation bar of that repository. There you can
+
+
+If you are the last reviewer you will get the option to squash the changes which will look like this. At this point there will have been other reviewers that have approved the code. If it looks good to you, go ahead and squash the changes into master/main.
+
 ### .Gitignore and README.md
 
 ### Usefull GIT commands
