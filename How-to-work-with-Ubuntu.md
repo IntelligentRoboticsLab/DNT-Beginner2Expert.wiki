@@ -1,16 +1,18 @@
 # Introduction
 This section explains how to use basic command line commands, what a PATH is and some of the associated terminology.
 
-# What is Ubuntu?
+## What is Ubuntu?
 Ubuntu is a Linux distribution developed by Canonical. It is an operating system based on the linux kernel, a descendent of one of the early operating systems, called Unix. The function of an operating system is as an interface between a computer user and its hardware. It manages things like memory management, process management and controlling peripheral devices such as disk drives and printers. In the rest of the guide we assume that you are using Ubuntu.
 
-# Installing Ubuntu
+## Installing Ubuntu
 Guidance for installing Ubuntu is usually given in the first year bachelors program that you follow. If needed, a guide on how to install Ubuntu can be found [here](https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview)
 
-# Opening the terminal
+# Basic commands
+## Opening the terminal
 The terminal can be opened using the keyboard shortcut Ctrl-Alt-T. Once you open the terminal you can use Ubuntu's default shell, Bash. The shell is a text-only user interface for Ubuntu. This means you can use it to perform all normal operations like making new files, moving files around, starting applications, etc. The text you see after opening the terminal is referred to as the prompt. Executing operations like making a new file can be done entering commands into the command line, the area behind the prompt where you can enter commands.
 
-# Basic commands
+Tip: If you have copied something into your clipboard, you can paste it in the terminal using Ctrl-Shift-V. 
+
 ## pwd
 All your files are stored in a file system, which consists of directories that contain other directories and files. Where you are in this hierarchy is referred to as your current working directory. When you initially open the terminal, you will find yourself in the home directory. To view your current working directory, use the command ```pwd```, which is short for 'print working directory'. This command will probably result in something like ```/home/YOUR_USERNAME```.
 
@@ -60,4 +62,8 @@ The following 9 characters describe who is allowed to manipulate that file in wh
 For executing a file it might be necessary to change these permissions, such that you are allowed to execute the file, this can be done with the command ```chmod```, usually ```chmod u+x```.
 
 # PATH
-An executable file can be executed from the command line by entering the path to that file. All commands you have entered so far are such executable files and can be found in ```/bin```. Check this for yourself (More information on the filesystem hierarchy can be found [here](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)). When executing how does your shell know what commands to execute? When executing a command, the shell will look into all directories on your PATH, if it can find the command you are executing. If it cannot not find the command, the command will fail. PATH is called environment variable. What directories are contained in your path can be found out by executing the command ```echo $PATH```. To set an environment variable you can use the command ```export```, for example the command ```export EDITOR=/usr/bin/vim```, will set the EDITOR environment variable to be ```/user/bin/vim```. To add another path to your PATH you could use the command ```export PATH="/path/to/dir:$PATH"```. However you will notice that upon closing the shell this change will be forgotten. To make sure this environment variable changes permanently, you can add the command ```export PATH="/path/to/dir:$PATH"``` to the file ```~/.bashrc``` which is a script (a file containing consecutive commands to be executed) that is executed every time a new shell session is started (every time you open the terminal).
+An executable file can be executed from the command line by entering the path to that file. All commands you have entered so far are such executable files and can be found in ```/bin```. Check this for yourself (More information on the filesystem hierarchy can be found [here](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)). When executing how does your shell know what commands to execute? When executing a command, the shell will look into all directories on your PATH, if it can find the command you are executing. If it cannot not find the command, the command will fail. PATH is called environment variable. What directories are contained in your path can be found out by executing the command ```echo $PATH```. To set an environment variable you can use the command ```export```, for example the command ```export EDITOR=/usr/bin/vim```, will set the EDITOR environment variable to be ```/user/bin/vim```. To add another path to your PATH you could use the command ```export PATH="/path/to/dir:$PATH"```. However you will notice that upon closing the shell this change will be forgotten. To make sure this environment variable changes permanently, you can add the command ```export PATH="/path/to/dir:$PATH"``` to the file ```~/.bashrc``` which is a script (a file containing consecutive commands to be executed) that is executed every time a new shell session is started (every time you open the terminal). The easiest way to quickly edit a file is by using nano, which is a basic terminal editor installed by default. When using nano you can navigate using the arrow keys, make the changes you want to make and then save and exit, with the keybinding Ctrl-X and choosing to save the modified buffer.
+
+# IDE
+
+# GIT
