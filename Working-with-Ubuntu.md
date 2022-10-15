@@ -150,12 +150,15 @@ Changes from master
 ### Doing a review and approving a pull request
 Sometimes you will be assigned to do a review, this means you will go through the pull request and check it. If you find mistakes you can leave behind comments, only after the code is perfect, you will approve the pull request. You can take part as a reviewer by navigating to the tab "Pull requests" in the navigation bar of that repository. There you can press "Review changes" and complete a code review. After completing the review, you can either just "comment", "approve" or "request changes". If you are the last reviewer you will get the option to "Merge pull request". At this point there will have been other reviewers that have approved the code. If it looks good to you, go ahead and merge the branch into master/main.
 
+### Cloning a project
+If you want to start working on an existing project, simply clone the project with the command ```git clone <url>```. This initializes the project, you can now simply work on it as you would after initializing the repository yourself.
+
 ### .Gitignore and README.md
-When you open a new repository on github. You get the option to add a README.md file and a .gitignore file. Besides in the code itself, documentation is often written in README.md. A README.md in the root of a project usually provides information about how to use the project install it as a package, etc. A .gitignore file is a file in which you can specify which files or directories you do not want tracked by git (this can be useful for credentials, log files, build files, etc, that should not be on git). For more information on the syntax take a look [here](https://git-scm.com/docs/gitignore).
+When you open a new repository on github you get the option to add a README.md file and a .gitignore file. Besides in the code itself, documentation is often written in README.md. A README.md in the root of a project usually provides information about how to use the project install it as a package, etc. A .gitignore file is a file in which you can specify which files or directories you do not want tracked by git (this can be useful for credentials, log files, build files, etc, that should not be on git). For more information on the syntax take a look [here](https://git-scm.com/docs/gitignore).
 
 ### Useful GIT commands
-git diff
-git log
-deleting files from git
-git clone
-showing merge conflicts
+These are some other git commands you might want to take a look at:
+
+- git diff - useful for solving merge conflicts
+- git log - show commit log
+- git rm - remove files from git
