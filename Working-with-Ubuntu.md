@@ -16,6 +16,8 @@ Tip: If you have copied something into your clipboard, you can paste it in the t
 ## pwd
 All your files are stored in a file system, which consists of directories that contain other directories and files. Where you are in this hierarchy is referred to as your current working directory. When you initially open the terminal, you will find yourself in the home directory. To view your current working directory, use the command ```pwd```, which is short for 'print working directory'. This command will probably result in something like ```/home/<your-username>```.
 
+Note: if you see notation with ```<>```, this means that this is something that is platform dependent or a parameter you can fill in yourself.
+
 ## cd
 You can change the directory you are in using the ```cd```, short for change directory command. Use this command by following it up with the name of the directory you want to go to or .. to move up to the parent directory. If you enter the command ```cd /```, you will go to the root of the file system, also referred to as the root directory. From here you can move back to your home directory by first going into the ```/home``` directory with the command ```cd home``` and then ```cd <your-username>```. You can also chain multiple ```cd``` commands by combining them with a ```/```. So you could also move from your root directory to your home directory with one command ```cd home/YOUR_USERNAME```. Since you will often need to go back to your home directory there is also a shortcut for this directory ```~``` just as there is with the root directory ```/```. These can also be chained, so you can use the command ```cd ~/Documents``` to change to the ```Documents``` directory. As you change directories you will see the prompt change, indicating in what directory you are.
 
@@ -34,7 +36,7 @@ Move into dir1. To print something in the terminal you can use the command ```ec
 When you want to execute multiple commands, you can use ```&&```, for example the command ```cd .. && echo hello``` will move to the parent directory and print hello to the terminal. It is also possible to pipe the output of one command to the input of another. You could pipe the output of the ```ls``` command into the ```grep``` command. The ```grep``` command can be used for searching. So piping the output of ```ls``` into ```grep```, means you can search through all listed files, when looking for a certain file in a directory, you could use the command ```ls || grep <filename>```. Play around with this and test this out. 
 
 ## Finding new information
-When finding information about commands or finding new commands, google is your best friend. But often more effective is using the command ```man``` followed by the command you want to find more information about. This will give a precise definition of that command. From now on you can use this tool to look up information about any of the given commands.
+When finding information about commands or finding new commands, google is your best friend. But often more effective is using the command ```man``` followed by the command you want to find more information about. This will give a precise definition of that command. From now on you can use this tool to look up information about any of the given commands. Additionally almost all commands take the ```-h``` or ```--help``` flag as a parameter for information about that command.
 
 # Ownership
 Some commands are only allowed to be executed by the superuser also referred to as root. To execute a command as root, prefix the command you want to use with ```sudo```.
@@ -79,6 +81,8 @@ You can also install newer versions of tools you have already installed. APT use
 
 Sometimes it might be the case that a package is not available or you want a newer version of the package than is currently available. In this case you might be provided a .deb file containing the package you want to install. For example for installing the newest version you can install a .deb file from the website. You can then install this package with the command ```sudo apt install <path-to-downloaded-deb-file>```. Once you have installed vscode, you can open it from the application menu, or you can open a file from the terminal using vscode with the command ```code <filename>```. If you have vscode installed you can install many useful extensions in the extensions tab on the left sidebar.
 
+Tip: do you want to check if a certain package exists or what version it is? Use the ```--version``` flag.
+
 # GIT
 You are reading this guide on the wikipage for the DNT-Beginner2Expert repository on github. What does git do exactly? Git is a version control system, which means it keeps track of your files and any changes you make to them. We use git to keep track of changes in our code and you will need to use git when moving on to the next step in this guide. In this section we will give a short overview of how git works and how you can use git, for more information you can always visit the [docs](https://www.git-scm.com/docs). Before we continue, you need to set up git.
 
@@ -107,18 +111,48 @@ Now you can to execute the command ```git add <filename>```, or instead of addin
 So what is a commit? You want to store the progress you make when implementing a feature in small steps. This way if you make mistakes, you can revert those mistakes and go back to a certain state in the project instead of having to revert all changes. Commits are small intermediate steps, make a habit of committing code often, because when you make a commit this will actually store the changes you made in the staging area locally. After running the ```git add``` command, run the ```git commit -m "<message-describing-your-change>"``` to store the change on your branch locally.
 
 ### Storing changes remotely
-Changes thus far are only stored locally. The command ```git push``` pushes the local changes to the remote server, but when setting up a new repository Git first needs to know to what remote repository you want to push your changes and what remote branch you want to push your local branch's changes to. You can create a new remote repository to push your changes to on the github [homepage](https://github.com/). You can give the repository a name and some additional settings that will be clarified for later. For now simply choose the default settings and click on "create repository". You can now add the remote repository with the command ```git remote add origin <url>```, you can copy the URL from the homepage of that repository. This remote will now have the name "origin". If you try the command ```git push``` now, you will get the message: "The current branch <branch-name> has no upstream branch.". This is git telling you it does not know to what remote branch you want to push your changes. The full format of the git push command is ```git push <remote-name> <local-branch-name>:<remote-branch-name>```. This will automatically make the new remote branch if it does not exist. If you leave away these specifications git will assume that the local branch name is equal to the remote branch name. However, you might not want to specify which branch you push to on every command, assuming your local branch always pushes to the remote branch with the same name, which is usually the case. Therefore you can set an "upstream branch" to which your branch pushes on default, this can be done using the command ```git push --set-upstream <remote-name> <local-branch-name>:<remote-branch-name>``` or ```git push -u <remote-name> <local-branch-name>:<remote-branch-name>```. Since the remote branch name is usually the same as the local branch name you can also use the command ```git push -u <remote-name> <local-branch-name>```, where git will assume the remote branch you are pushing to has the same name as your local branch. After specifying an upstream branch you can simply run the command ```git push``` and git will push the changes from that branch to the remote upstream branch.
+Changes thus far are only stored locally. The command ```git push``` pushes the local changes to the remote server, but when setting up a new repository Git first needs to know to what remote repository you want to push your changes and what remote branch you want to push your local branch's changes to. You can create a new remote repository to push your changes to on the github [homepage](https://github.com/). You can give the repository a name and some additional settings that will be clarified for later. For now simply choose the default settings and click on "create repository". You can now add the remote repository with the command ```git remote add origin <url>```, you can copy the URL from the homepage of that repository. This remote will now have the name "origin". If you try the command ```git push``` now, you will get the message: "The current branch <branch-name> has no upstream branch.". This is git telling you it does not know to what remote branch you want to push your changes. The full format of the git push command is ```git push <remote-name> <local-branch-name>:<remote-branch-name>```. This will automatically make the new remote branch if it does not exist. If you leave away these specifications git will assume that the local branch name is equal to the remote branch name. However, you might not want to specify which branch you push to on every command, assuming your local branch always pushes to the remote branch with the same name, which is usually the case. Therefore you can set an "upstream branch" to which your branch pushes on default, this can be done using the command ```git push --set-upstream <remote-name> <local-branch-name>:<remote-branch-name>``` or ```git push -u <remote-name> <local-branch-name>:<remote-branch-name>```. Since the remote branch name is usually the same as the local branch name you can also use the command ```git push -u <remote-name> <local-branch-name>```, where git will assume the remote branch you are pushing to has the same name as your local branch. After specifying an upstream branch, you can simply run the command ```git push``` and git will push the changes from that branch to the remote upstream branch.
 
+### Merging
+At a certain point you will want to merge your branches, probably you will want to merge a branch into the main/master branch. This is something that can be done by creating a pull request. You can make a new pull request by navigating to the "Pull requests" tab in the menu of your repository. Here you can press "New pull request". In the menu that follows you can select which branch you want to merge into which other branch. Next you can press create pull request and add a comment to describe the changes you have made. Here you can also assign other members as reviewers. This is necessary, because usually a repository is set up in such a way that no changes are allowed to be made to the master/main branch unless enough people have reviewed that code (checked if it works properly). We do this to make sure that no bugs are ever pushed to the master/main branch. Finally after assigning another member to do a review (they will get a mail notifying them), you can press "Create pull request". After receiving two approvals it will become possible to finally merge your changes to the master/main branch.
 
-<>-notation
+### Merge conflicts
+A merge conflict happens when you are merging into a branch and git does not automatically know what changes to use, the changes in the branch you are merging to, or the changes you made in your branch.
 
-external repo
+I will now shortly describe a situation in which this scenario can occur. Lets say Alice and Bob both branch away from the master/main, and edit the same file. Alice merges her branch into master/main first and has no problems, her changes to that file are merged into the master/main branch. Next, Bob tries to merge his branch with master/main, but a problem occurs. Git does not know whether it should take the changes Alice made to the file or the changes Bob made to the file in the resulting merge of these two branches. This is called a merge conflict. To solve the merge conflict it is necessary for either Bob are Alice to tell git what changes are to be approved.
 
-merging
-merge conflicts
+Ideally you do not want to create a merge conflict on the master/main branch. So before creating a new pull request it is best practice to first pull the master/main branch on your own branch, this can be done by first making sure you are on your own branch (you can always check this using ```git status```) and then using the command ```git fetch <remote-name>```, this will update all local branches to their counterparts on the remote server. Now you can use the command ```git merge <master/main>``` to merge any changes made on the master branch in your branch. Now you can fix the merge conflict there, and then create a pull request for the final merged branch, preventing merge requests on the master/main branch. Instead of running ```git fetch``` and ```git merge``` you can also run the command ```git pull <remote-name> <master/main>```. Under the hood it will do something very similar to writing out the two commands explicitly.
+
+Note: in this example the remote-name is "origin".
+
+So how do you fix the merge conflict after running the command ```git pull <remote-name> <master/main>```? You will see a message indicating in which files the merge conflict has occurred. In the files where the merge conflict has occurred you will see something like this on every location there is a merge conflict:
+
+```
+<<<<<<< HEAD
+Your changes
+=======
+Changes from master
+>>>>>>> SHA-1 of the last commit on the branch you are merging into your branch (in this case master)
+```
+
+You have to go through all these conflicts and edit them such that all that is left at the location of the merge conflict are the changes you want to have in the final merged result. IDEs can make this process easier. After solving the merge conflict, add, commit and push the final changes to your branch and create the pull request. After editing solving a  singe conflict you code with thus usually be either:
+
+```
+Your changes
+```
+
+or
+
+```
+Changes from master
+```
+
+### Doing a review and approving a pull request
+### .Gitignore and README.md
+
+### Usefull GIT commands
+git diff
+git log
 deleting files from git
-
-.gitignore
-README.md
-
-useful commands
+git clone
+showing merge conflicts
