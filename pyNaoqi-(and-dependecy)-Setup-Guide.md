@@ -84,7 +84,7 @@ python2
 import naoqi
 ```
 If this code runs without any errors everything works!
-If it doesn't, check the Known Naoqi Errors section.
+If it doesn't, check the Known pyNaoqi Errors section.
 
 ## Known pyNaoqi Errors
 
