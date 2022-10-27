@@ -14,7 +14,8 @@
   * Applied programming
   * Computer Vision
 * [Robot usage](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/How-to-use-the-NAOv6-robot) 
-  * Setting up
+  * Setting up DNT
+  * [Setting up pyNaoqi](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/pyNaoqi-(and-dependecy)-Setup-Guide)
   * [Connecting and compiling](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Connecting-and-compiling)
   * [Teamcopy](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/How-to-teamcopy)
 * [Playing a match](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/What-are-the-Robocup-rules%3F)
