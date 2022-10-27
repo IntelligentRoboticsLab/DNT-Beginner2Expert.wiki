@@ -55,12 +55,11 @@ or
 vim ~/.bashrc # If you're crazy
 ```
 
-Add these lines at the bottom of the file and replace '/path/to/pynaoqi' with the absolute path to the folder you just extracted
-```bash
-export PYTHONPATH=${PYTHONPATH}:/path/to/pynaoqi/lib/python2.7/site-packages
-export QI_SDK_PREFIX=/path/to/pynaoqi
-```
-If you placed the pynaoqi folder in the suggested folder the above line should look a bit like this
+At the bottom of this file you will place two commands that will tell your system where to find pyNaoqi.
+* PYTHONPATH will point to /lib/python2.7/site-packages inside the pynaoqi folder
+* QI_SDK_PREFIX will point to the pynoaqi folder itself
+
+If you placed the pynaoqi folder in the suggested folder the above line should look a bit like this, but if you place them somewhere else you have to change the directory.
 ```bash
 export PYTHONPATH=${PYTHONPATH}:/home/[your name here]/Documents/DNT/pynaoqi/lib/python2.7/site-packages
 export QI_SDK_PREFIX=/home/[your name here]/Documents/DNT/pynaoqi
