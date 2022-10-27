@@ -17,13 +17,6 @@ python2 -m pip install opencv-python==4.2.0.32
 python2 -m pip install numpy
 ```
 
-## [Optional] Pip not installed
-If you have trouble installing these packages with pip, because it isn't installed, try the following commands.
-```bash
-curl https://bootstrap.pypa.io/pip/2.7/get-pip.py --output get-pip.py
-python2 get-pip.py
-```
-
 # pyNaoqi SDK
 ##### _Version 2.4.3.28 of the pynaoqi-python2.7 sdk has been proven to work correctly, but isn't used anymore_
 ##### _Version 2.8.6.23 of the pynaoqi-python2.7 sdk has been proven to also work correctly_
