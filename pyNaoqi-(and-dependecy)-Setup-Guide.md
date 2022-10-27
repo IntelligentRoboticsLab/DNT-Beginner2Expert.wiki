@@ -23,7 +23,7 @@ python2 -m pip install numpy
 
 ## Downloading
 
-[Download pyNaoqi version 2.8.7.4 here](https://drive.google.com/file/d/1V0vkp9Nj_58pe_mGUsniX0pIwjEyS4hL/view?usp=sharing)
+[Download pyNaoqi version 2.8.7.4 here](https://drive.google.com/file/d/1PdCnyAdjyJjppOrnbjfrv_0ZmG8EQczB/view?usp=sharing)
 
 SDKs for other Operating systems can be found [here](https://www.softbankrobotics.com/emea/en/support/nao-6/downloads-softwares)
 
