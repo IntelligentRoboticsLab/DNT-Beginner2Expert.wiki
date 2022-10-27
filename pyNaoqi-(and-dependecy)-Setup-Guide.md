@@ -82,6 +82,7 @@ Run these commands in a terminal
 ```python
 python2
 import naoqi
+import cv2
 ```
 If this code runs without any errors everything works!
 If it doesn't, check the Known pyNaoqi Errors section.
