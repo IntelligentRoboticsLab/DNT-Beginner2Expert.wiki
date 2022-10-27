@@ -1,0 +1,1 @@
+[pyNaoqi Setup Guide] (https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/pyNaoqi-(and-dependecy)-Setup-Guide)
