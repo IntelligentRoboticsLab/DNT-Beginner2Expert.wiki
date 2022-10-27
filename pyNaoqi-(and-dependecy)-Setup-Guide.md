@@ -5,7 +5,7 @@ If anything in this guide seems outdated, you can check the documentation for 2.
 # Python 2.7
 Install python2 using
 ```
-sudo apt install python2
+sudo apt install python2 python-pip
 ```
 
 ## Installing Opencv
