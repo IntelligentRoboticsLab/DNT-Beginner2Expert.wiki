@@ -55,10 +55,10 @@ or
 vim ~/.bashrc # If you're crazy
 ```
 
-Add these lines at the bottom of the file and replace '/path/to/pynaoqi-folder' with the absolute path to the folder you just extracted
+Add these lines at the bottom of the file and replace '/path/to/pynaoqi' with the absolute path to the folder you just extracted
 ```bash
-export PYTHONPATH=${PYTHONPATH}:/path/to/pynaoqi-folder/lib/python2.7/site-packages
-export QI_SDK_PREFIX=/path/to/pynaoqi-folder
+export PYTHONPATH=${PYTHONPATH}:/path/to/pynaoqi/lib/python2.7/site-packages
+export QI_SDK_PREFIX=/path/to/pynaoqi
 ```
 If you placed the pynaoqi folder in the suggested folder the above line should look a bit like this
 ```bash
