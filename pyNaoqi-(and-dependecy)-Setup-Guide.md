@@ -89,13 +89,9 @@ If it doesn't, check the Known pyNaoqi Errors section.
 
 ## Known pyNaoqi Errors
 
-ImportError: libpython2.7.so.1.0: cannot open shared object file: No such file or directory
-
-Solution: set LD_LIBRARY_PATH in the same way you set PYTHONPATH.
-
 ImportError: No module named naoqi
 
-Solution: PYTHONPATH not correcctly set. Check the testing section to see if the path is set corretly.
+Solution: PYTHONPATH not correctly set. Check the testing section to see if and to what the path is set.
 
 ImportError: version `ZLIB_1.2.9' not found
 
