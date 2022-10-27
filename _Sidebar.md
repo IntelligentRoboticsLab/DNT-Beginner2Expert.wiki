@@ -12,10 +12,10 @@
 * [Python](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Programming-in-python)
   * [Basic programming concepts](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Programming-in-python#basic-programming-concepts)
   * Applied programming
-  * Computer Vision
+  * [Computer Vision](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Computer-Vision-Assignment)
 * [Robot usage](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/How-to-use-the-NAOv6-robot) 
   * Setting up DNT
-  * [Setting up pyNaoqi](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/pyNaoqi-(and-dependecy)-Setup-Guide)
+  * [pyNaoqi Setup Guide](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/pyNaoqi-(and-dependecy)-Setup-Guide)
   * [Connecting and compiling](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Connecting-and-compiling)
   * [Teamcopy](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/How-to-teamcopy)
 * [Playing a match](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/What-are-the-Robocup-rules%3F)
