@@ -3,7 +3,7 @@ This guide is meant for linux users and has been proven to work for Ubuntu 20.04
 If anything in this guide seems outdated, you can check the documentation for 2.8 [here](http://doc.aldebaran.com/2-8/dev/python/install_guide.html)
 
 # Python 2.7
-Install python2 using
+Install python2 and pip using
 ```
 sudo apt install python2 python-pip
 ```
