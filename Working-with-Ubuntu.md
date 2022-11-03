@@ -126,6 +126,8 @@ ssh-add -K <path-to-your-private-key>
 You should now be able to use git to access this repository or make new repositories yourself.
 
 ## Using git
+Later on in this guide, there will be some small programming assignments you can do (in the chapter python - programming assignments). While doing these assignments you also get to know git. So you can follow along and try out these different commands during by starting out the assignments.
+
 You can initialize a new git repository by locally making a new directory and the running the command ```git init```. This will create a .git directory in your repository, which git uses to store information about your repository. If you want to see this directory you need to use the ```-a``` flag with the command ```ls```, which indicates you want to see all files, including hidden files (files/directories that have a name starting with a).
 
 ### Branches
