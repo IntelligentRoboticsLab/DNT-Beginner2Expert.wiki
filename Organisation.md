@@ -1,7 +1,18 @@
-_What is the deal with working days anyway?_
+# Slack
+The main channel of communication is via slack. Here you can send other team members personal messages. There are also several shared channels that used to make announcements or share information on specific topics or do polls on availability.
+
+Channels:
+* **general**: This channel is for team-wide communication and announcements. All team members are in this channel.
+* **events**: Discuss if you can make it to an event.
+* **notifications**: All notifications from external channels are posted here.
+* **random**: A place for non-work-related flimflam, faffing, hodge-podge or jibber-jabber you'd prefer to keep out of more focused work-related channels.
+* **feedback-on-dnt-tutorials**: A place where you can give feedback on the tutorials for new members (the tutorial you are looking at right now). 
+
 
 # Meetings
-During the year, there will be regular meetings where we will discuss events, talk about everybody's progress and work on the code. Once every two weeks there will be a normal meeting, while the meeting in the other week will be a stand-up. You are expected to attend meetings, and to notify the team leader when you cannot. Attendance at meetings will be taken. The purpose of this will be explained below.
+During the year, there will be regular meetings where we will discuss events, talk about everybody's progress and work on the code. Once every two weeks there will be a normal meeting, while the meeting in the other week will be a stand-up. You are expected to attend meetings, and to notify the team leader when you cannot. Attendance at meetings will be taken. The purpose of this will be explained below. These meetings are hybrid, so you can also join them via Discord. If you do miss a meeting, you can always take a look at the [agenda items and meeting notes](https://drive.google.com/drive/u/0/folders/1FO89ugcke5PUUNMvKBY2aHNPsDXR0wMg).
+
+_What is the deal with working days anyway?_
 
 # Working days
 There will also be so-called 'working days' in the weekend, where we get together for a day and work on our tasks, making cooperation and asking questions a lot easier. On some of these working days, we will play a test match where one team uses old(er) code, and the other team new code, which allows us to test new code more extensively and compare it to previous versions. Attendance at these working days is highly recommended.
