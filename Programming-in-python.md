@@ -66,9 +66,4 @@ jupyter notebook ./python_tutorials
 
 This will start the jupyter notebook server in the ```python_tutorials``` directory, where the files are stored for this chapter of the guide. When you run this command it should open the interactive environment in the browser where you have an overview of the folders that contain all the files you will need this chapter. To get started click on the directory ```basic_programming_concepts``` and open the file ```Using notebooks```.
 
-# Order of the jupyter notebooks
-- Using notebooks
-- Control flow
-- Functions
-
 # Additional sources
