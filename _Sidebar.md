@@ -2,6 +2,7 @@
   * [How to use this guide](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki#how-to-use-this-guide)
   * [Who are we?](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki#who-are-we)
   * [Dutch Nao Team Foundation](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki#dutch-nao-team-foundation)
+* [Organisation](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Organisation)
 * [Working with Ubuntu](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu)
   * [Introduction](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu#introduction)
   * [Basic commands](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu#basic-commands)
