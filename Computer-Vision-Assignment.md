@@ -16,3 +16,5 @@ If you get your code to work on the images, you can implement the functions for 
 In the main function you can make it so that you can switch between the different camera types depending on the value of CAMERA_TYPE.
 
 ### 2. Ball Tracker
+
+Only after you have completed the previous part you can move on Ball Tracker. Here you will make use of your previous work and apply it to actually following the ball and trying to perform a kick. This will show you some of the basics of how you can interact with the robots walking abilities.
