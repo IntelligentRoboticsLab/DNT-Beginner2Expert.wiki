@@ -14,7 +14,7 @@
   * [Package manager](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu#package-manager)
   * [GIT](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu#git)
 * [Python](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Programming-in-python)
-  * [Basic programming concepts](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Programming-in-python#basic-programming-concepts)
+  * [Programming concepts](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Programming-in-python#basic-programming-concepts)
   * Applied programming
   * [Computer Vision](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Computer-Vision-Assignment)
 * [Robot usage](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/How-to-use-the-NAOv6-robot) 
