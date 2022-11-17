@@ -126,7 +126,7 @@ ssh-add -K <path-to-your-private-key>
 You should now be able to use git to access this repository or make new repositories yourself.
 
 ## Using git
-Later on in this guide, there will be some small programming assignments you can do (in the chapter python - programming assignments). While doing these assignments you also get to know git. So you can follow along and try out these different commands during by starting out the assignments.
+In this section, try following along and see for yourself what these different commands do.
 
 You can initialize a new git repository by locally making a new directory and the running the command ```git init```. This will create a .git directory in your repository, which git uses to store information about your repository. If you want to see this directory you need to use the ```-a``` flag with the command ```ls```, which indicates you want to see all files, including hidden files (files/directories that have a name starting with a).
 
@@ -143,7 +143,7 @@ command. You will see several things, the first is 'on branch master'. So what d
 git checkout -b <branch-name>
 ```
  
-To list all local branches you can use the command ```git branch``` (what the difference is between local branches and remote branches will be clarified in the next section). To switch branches you can use the command ```git checkout <branch-name>```. Later once the feature has been completed and it is verified everything works as it should, the branch can be merged back into the master/main branch, adding all the new changes. By using branches, different people can working on different features at the same time without having conflicts while working in the same files again.
+To list all local branches you can use the command ```git branch``` (what the difference is between local branches and remote branches will be clarified in the next section). To switch branches you can use the command ```git checkout <branch-name>```. Later once the feature has been completed and it is verified everything works as it should, the branch can be merged back into the master/main branch, adding all the new changes. By using branches, different people can working on different features at the same time without having conflicts while working in the same files.
 
 ### Storing changes locally
 After ```git status``` command in the previous step, the next thing you saw was "No commits yet". This 
@@ -226,7 +226,7 @@ Changes from master
 >>>>>>> SHA-1 of the last commit on the branch you are merging into your branch (in this case master)
 ```
 
-You have to go through all these conflicts and edit them such that all that is left at the location of the merge conflict are the changes you want to have in the final merged result. IDEs can make this process easier. After solving the merge conflict, add, commit and push the final changes to your branch and create the pull request. After editing solving a  singe conflict you code with thus usually be either:
+You have to go through all these conflicts and edit them such that all that is left at the location of the merge conflict are the changes you want to have in the final merged result. IDEs can make this process easier. After solving the merge conflict, add, commit and push the final changes to your branch and create the pull request. After editing solving a single conflict your code will thus usually be either:
 
 ```
 Your changes
@@ -237,6 +237,8 @@ or
 ```
 Changes from master
 ```
+
+Lets try creating a merge request in a new repository so we can try all of this out. TODO.
 
 ### Doing a review and approving a pull request
 Sometimes you will be assigned to do a review, this means you will go through the pull request and check it. If you find mistakes you can leave behind comments, only after the code is perfect, you will approve the pull request. You can take part as a reviewer by navigating to the tab "Pull requests" in the navigation bar of that repository. There you can press "Review changes" and complete a code review. After completing the review, you can either just "comment", "approve" or "request changes". If you are the last reviewer you will get the option to "Merge pull request". At this point there will have been other reviewers that have approved the code. If it looks good to you, go ahead and merge the branch into master/main.
