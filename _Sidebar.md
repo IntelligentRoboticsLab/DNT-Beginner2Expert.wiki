@@ -15,7 +15,7 @@
   * [GIT](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu#git)
 * [Python](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Programming-in-python)
   * [Programming concepts](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Programming-in-python#basic-programming-concepts)
-  * [Programming assignments]()
+  * [Assignments]()
   * [Computer Vision](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Computer-Vision-Assignment)
 * [Robot usage](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/How-to-use-the-NAOv6-robot) 
   * Setting up DNT
