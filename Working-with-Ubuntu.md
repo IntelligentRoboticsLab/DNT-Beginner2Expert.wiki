@@ -238,7 +238,114 @@ or
 Changes from master
 ```
 
-Lets try creating a merge request in a new repository so we can try all of this out. TODO.
+### Making a merge conflict
+Lets try creating a merge request in a new repository so we can try all of this out, feel free to use the ```git status``` command anywhere during this process. First make a new directory in which we are going to work and change our working directory to that directory.
+
+```
+mkdir ~/Documents/testing_repo &&
+cd ~/Documents/testing_repo
+```
+
+Now add a simple textfile to that directory named ```test.txt``` with the content "This is a test.".
+
+
+```
+echo "This is a test." > test.txt
+```
+
+Initialize a local git repository.
+
+
+```
+git init
+```
+
+Add and commit the changes.
+
+```
+git add test.txt &&
+git commit -m "Initial commit"
+```
+
+Next go to github, log in and make a new private repository, you can choose your own name. A description is unnecessary and you can leave all other default options as they are. Click on Create repository. Now we have made a remote repository. Lets push the content of our local repository to this remote repository. The instructions for doing this are shown in the browser on github after you created the new repository. It should look somewhat like this:
+
+```
+git remote add origin git@github.com:<username>/<repo-name>.git
+git branch -M main
+git push -u origin main
+```
+
+Execute these commands and take a look at the repository in the browser after reloading the page. You should see that you are on the main branch and that the repository contains one text file. You can click on it to see the contents we wrote to that file.
+
+Now lets pretend we are a team member Bob working on this documents. Make a new branch (with the name bob), change the contents of the first line to "my name is bob" and then add and commit the file.
+
+```
+git checkout -b bob &&
+echo "My name is Bob." > test.txt &&
+git add test.txt &&
+git commit -m "Changed the contents of test.txt"
+```
+
+He now pushes his changes to the remote.
+
+```
+git push -u origin bob
+```
+
+Lets say that Alice is working on the same document. Lets change the directory back to main (this is where Alice would start when working).
+
+```
+git checkout main
+```
+
+Then she executes roughly the same commands, but writes a different content to the same line in the same file.
+
+```
+git checkout -b alice &&
+echo "My name is Alice." > test.txt &&
+git add test.txt &&
+git commit -m "Changed the contents of test.txt"
+```
+
+She now pushes her changes to the remote.
+
+```
+git push -u origin alice
+```
+
+After doing this take a look at the repository in the browser. You should now be able to change the branch your looking at from main to alice or bob. On this branch you should now see that the corresponding contents has been written to the test.txt file on that branch.
+
+Go to alices branch. Alice want to merge the changes she made to the main branch. She can do that by pressing "pull requests" in the repository menu in the browser. There you should see a message like "alice had recent pushes x minutes ago". Press "Compare & pull request". Write a description and press "Create pull request". Git will now check if it is able to merge the changes into master. Usually first you must first get two reviews but for now, lets pretend we got those review and press "Merge pull request" and "confirm merge". You can now press on the "code" in the menu on the top to go back to viewing the content of the repository. You should be on the branch main and if you click on test.txt you should see the contents that Alice merged into the main branch.
+
+After Alice was doing her work, Bob also wants to merge his changes into main. He wants to fix any potential merge conflicts on his own branch, so he first merges the main branch into his own branch. We do this by first pretending we are Bob by checking out to his branch. 
+
+```
+git checkout bob
+```
+
+Then we merge the main branch into ours.
+
+```
+git pull origin main
+```
+
+If this is the first time you execute this command, you will probably get a message now asking you what strategy you want to use for solving conflicts when executing this command. If this happens, choose the top strategy and execute the command ```git config pull.rebase false``` and execute the command ```git pull origin main``` again.
+
+You should now see a message warning you that a merge conflict has occurred in test.txt.
+
+To solve the merge conflict, edit text.txt using an editor of your choice just as we have described above, by choosing the content that you want it to make into the main branch.
+
+Now add, commit and push the changes.
+
+```
+git add test.txt &&
+git commit -m "solved merge conflict" &&
+git push
+```
+
+Now create and accept a pull request just as we did with Alice. You have now successfully solved a merge conflict as Bob!
+
+Tip: Always update your own branch with a command like ```git pull origin main``` before making a pull request!
 
 ### Doing a review and approving a pull request
 Sometimes you will be assigned to do a review, this means you will go through the pull request and check it. If you find mistakes you can leave behind comments, only after the code is perfect, you will approve the pull request. You can take part as a reviewer by navigating to the tab "Pull requests" in the navigation bar of that repository. There you can press "Review changes" and complete a code review. After completing the review, you can either just "comment", "approve" or "request changes". If you are the last reviewer you will get the option to "Merge pull request". At this point there will have been other reviewers that have approved the code. If it looks good to you, go ahead and merge the branch into master/main.
