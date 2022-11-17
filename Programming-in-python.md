@@ -1,7 +1,7 @@
-This page explains some basic programming concepts using python and how to use jupyter notebooks.
+This page explains programming concepts using python and how to use jupyter notebooks. Additionally there are also some assignments with tests that you can use to test your understanding.
 
-# Basic programming concepts
-The language we will will use to explain basic programming concepts in this guide is python3. This should be installed by default, but you can check for sure by running the command ```python3 --version```.
+# Programming concepts
+The language we will will use to explain programming concepts in this guide is python3. This should be installed by default, but you can check for sure by running the command ```python3 --version```.
 
 ## What is programming language?
 A computer is built up from simple logic gates that can only operate on a binary input represented by either a high voltage level or a low voltage level, with each representing either a one or a zero. That means that when we want to give a computer instructions, these have to be given in binary, referred to as machine code. Writing machine code directly takes up way to much time as it is very difficult to read and very low level. Therefore, we usually write instructions for a computer in a programming language, an abstraction that is easier for us to understand. The code written in a programming language is usually translated to machine code in several steps and the resulting binary is then executed.
@@ -65,5 +65,10 @@ jupyter notebook ./python_tutorials
 ```
 
 This will start the jupyter notebook server in the ```python_tutorials``` directory, where the files are stored for this chapter of the guide. When you run this command it should open the interactive environment in the browser where you have an overview of the folders that contain all the files you will need this chapter. To get started click on the directory ```basic_programming_concepts``` and open the file ```Using notebooks```.
+
+# Assignments
+## Rock paper scissors
+## Morse code
+## Manipulating images
 
 # Additional sources
