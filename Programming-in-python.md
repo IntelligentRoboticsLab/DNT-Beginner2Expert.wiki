@@ -67,9 +67,21 @@ jupyter notebook ./python_tutorials
 This will start the jupyter notebook server in the ```python_tutorials``` directory, where the files are stored for this chapter of the guide. When you run this command it should open the interactive environment in the browser where you have an overview of the folders that contain all the files you will need this chapter. To get started click on the directory ```programming_concepts``` and open the file ```Using notebooks```. If you are done working with these jupyter notebooks, save your progress and shutdown the notebook server by pressing ctrl-c in the terminal where you started the server.
 
 # Assignments
-We have given you a lot of guidance via in the notebooks thus far. Now, a few assignments are provided that allow you to test your understand on some of the concepts we discussed, you are free to come up with your own solutions. If you want to check your solution you can do so by using the provided test. You can run these tests with the comman ```TODO```/. The starting points for these assignments are defined in ```/python_tutorials/assignments
+We have given you a lot of guidance via in the notebooks thus far. Now, a few assignments are provided that allow you to test your understand on some of the concepts we discussed, you are free to come up with your own solutions. If you want to check your solution you can do so by using the provided test. You can run these tests with the command ```pytest```. The starting points for these assignments are defined in ```/python_tutorials/assignments
 
 ## Rock paper scissors
+```
+if __name__ == "__main__":
+```
+
+https://stackoverflow.com/questions/419163/what-does-if-name-main-do
+
+testing individual functions
+
+import random
+
+play several games
+
 ## Morse code
 ## Manipulating images
 
