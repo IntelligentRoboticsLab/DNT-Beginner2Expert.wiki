@@ -83,6 +83,9 @@ import random
 play several games
 
 ## Morse code
+
+https://morsedecoder.com/
+
 ## Manipulating images
 
 # Additional sources
