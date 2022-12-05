@@ -67,20 +67,42 @@ jupyter notebook ./python_tutorials
 This will start the jupyter notebook server in the ```python_tutorials``` directory, where the files are stored for this chapter of the guide. When you run this command it should open the interactive environment in the browser where you have an overview of the folders that contain all the files you will need this chapter. To get started click on the directory ```programming_concepts``` and open the file ```Using notebooks```. If you are done working with these jupyter notebooks, save your progress and shutdown the notebook server by pressing ctrl-c in the terminal where you started the server.
 
 # Assignments
-We have given you a lot of guidance via in the notebooks thus far. Now, a few assignments are provided that allow you to test your understand on some of the concepts we discussed, you are free to come up with your own solutions. If you want to check your solution you can do so by using the provided test. You can run these tests with the command ```pytest```. The starting points for these assignments are defined in ```/python_tutorials/assignments
+We have given you a lot of guidance via in the notebooks thus far. Now, a few assignments are provided that allow you to test your understand on some of the concepts we discussed, you are free to come up with your own solutions. The starting points for these assignments are defined in ```/python_tutorials/assignments```.
+
+For each assignment you will find several files: ```template.py```, ```solution.py```, ```test_template.py```. ```solution.py``` contains the solution to an assignment, feel free to take a look here is you are stuck. ```template.py``` is where you will write your code, often any functions you need to write will already be defined here. Lastly ```test_template.py``` is a file that contains tests. You can run these tests by executing the command ```pytest```. Before starting you need to install ```opencv-python```.
 
 ## Rock paper scissors
+The first assignment is implementing rock, paper, scissors. If you want to test the functions you have defined for yourself, you can put a function in the ```run``` function, which is the entry point to the program.
+
+Start by implementing the ```get_user_action``` function. This function should  use the provided ```get_user_input``` function to get user input. If the user does not input the strings "rock", "paper" or "scissors", ask for input again. When the user inputs one of these three strings, return it. Note, a list of possible actions is already provided at the top of the file.
+
+Next lets make the computer generate a move. Do this by implementing the ```get_computer_move``` function. To implement this function you should make use of the random library. You can find documentation on this library [here](https://docs.python.org/3/library/random.html).
+
+Now implement the ```print_result``` function. This function should not return anything and only print results based on the ```user_action``` and ```computer_action``` provided as arguments.
+
+First print: "You played {user_action}, the computer played {computer_action}."
+Then there are several cases:
+- If both players did the select the same action, print: "Both players selected {user_action}. It's a tie!"
+- If the user selects rock and the computer selects scissors, print: "Rock smashes scissors! You win!"
+- If the user selects rock and the computer selects paper, print: "Paper covers rock! You lose!"
+- If the user selects paper and the computer selects rock, print: "Paper covers rock! You win!"
+- If the user selects paper and the computer selects scissors, print: "Scissors cuts paper! You lose!"
+- If the user selects scissors and the computer selects paper, print: "Scissors cuts paper! You win!"
+- If the user selects scissors and the computer selects rock, print: "Rock smashes scissors! You lose!"
+
+Next implement the ```play``` this function should ask for user input, the generate a computer move and then print the result.
+
+Next implement the ```wants_to_play_again``` function. This function is a lot like the ```get_user_action``` function. Except it only accepts "yes" and "no" as input.
+
+Lastly, tie everything together in the ```run``` function. Run the play function in a loop, after every round ask the user if they want to play again. If they do not, break out of the loop.
+
+Note: you might see the following if-statement at the bottom of the file:
+
 ```
 if __name__ == "__main__":
 ```
 
-https://stackoverflow.com/questions/419163/what-does-if-name-main-do
-
-testing individual functions
-
-import random
-
-play several games
+It is a convention to define the entry point in this way. This if statement will only be true if the file is executed. This means the functions are not accidentally run when this file is imported by another file. 
 
 ## Morse code
 
