@@ -122,6 +122,6 @@ Before manipulating images, you need to define functions to write an image from 
 
 Now implement the other functions, we will give a few tips for some of these functions:
 - ```to_grayscale```: take the average of the three channels.
-- ```to_black_white```: use to_grayscale then make a threshold using opencv.
+- ```to_black_white```: use ```to_grayscale```, then make a threshold using opencv.
 - ```get_channel```: read the explanation in the previous paragraph.
 - ```rotate_nn```: this one is tricky, so we will give a little more detailed explanation. Think about this problem in terms of where a certain pixel in the rotated image comes from. Map each row and column in the output to the row and column in the input image that it comes from. It should be clear that when trying to figure out where a certain pixel comes from in the source image, this location might not necessarily be precisely on a row or column in the source image, therefore you need to round off to get an approximation to the nearest pixel, this is also referred to as [nearest neighbour interpolation](https://en.wikipedia.org/wiki/Nearest-neighbor_interpolation).
