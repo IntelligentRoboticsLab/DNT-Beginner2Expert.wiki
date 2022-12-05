@@ -72,7 +72,7 @@ We have given you a lot of guidance via in the notebooks thus far. Now, a few as
 For each assignment you will find several files: ```template.py```, ```solution.py```, ```test_template.py```. ```solution.py``` contains the solution to an assignment, feel free to take a look here is you are stuck. ```template.py``` is where you will write your code, often any functions you need to write will already be defined here. Lastly ```test_template.py``` is a file that contains tests. You can run these tests by executing the command ```pytest```. Before starting you need to install ```opencv-python```.
 
 ## Rock paper scissors
-The first assignment is implementing rock, paper, scissors. If you want to test the functions you have defined for yourself, you can put a function in the ```run``` function, which is the entry point to the program.
+The first assignment is implementing the game [rock, paper, scissors](https://en.wikipedia.org/wiki/Rock_paper_scissors). If you want to test the functions you have defined for yourself, you can put a function in the ```run``` function, which is the entry point to the program.
 
 Start by implementing the ```get_user_action``` function. This function should  use the provided ```get_user_input``` function to get user input. If the user does not input the strings "rock", "paper" or "scissors", ask for input again. When the user inputs one of these three strings, return it. Note, a list of possible actions is already provided at the top of the file.
 
@@ -102,12 +102,26 @@ Note: you might see the following if-statement at the bottom of the file:
 if __name__ == "__main__":
 ```
 
-It is a convention to define the entry point in this way. This if statement will only be true if the file is executed. This means the functions are not accidentally run when this file is imported by another file. 
+It is a convention to define the entry point to python programs in this way. This if statement will only be true if the file is executed. This means the functions are not accidentally run when this file is imported by another file. 
 
 ## Morse code
+In this assignment we will be implementing functionality to encode and decode [Morse](https://en.wikipedia.org/wiki/Morse_code) code. We will be using the same conventions as found on [this](https://morsedecoder.com/) site, you can also use it to check your results. Before working on this assignment, take a look at the [argparse](https://docs.python.org/3/library/argparse.html?highlight=argparse#module-argparse) library and try to understand how we use it here (play around with it).
 
-https://morsedecoder.com/
+The first function you should implement is the ```read_file``` function. It should read a file at the provided path and then replace all newlines with spaces.
+
+Next, implement the ```write_to_file``` function. Which simply write a given string to a file on the provided path.
+
+Lastly, implement the ```Morse.decrypt``` function and the ```Morse.encrypt``` function. You can find examples of inputs and outputs in the directories ```plaintexts``` and ```ciphertexts```.
+
+Try using the CLI!
 
 ## Manipulating images
+As a preparation for working with opencv and reading images in the computer vision chapter, in this last assignment we will be manipulating images in several ways. This file contains a list of functions that all manipulate a given input image is some way. Work from top to bottom as the functions are ordered from easier to more difficult to implement.
 
-# Additional sources
+Before manipulating images, you need to define functions to write an image from and to a file. Implement the ```read_img``` and ```save_image``` functions. To do this use the opencv library. Before moving on to implementing the next functions, take a look at what an image looks like once you read it from a file. You can use the images in ```/images/``` as examples. You should see a three dimensional array. An array of 3 values for each pixel. These three values represent for each of the colors "g", "r", "b" how much of that color should be in that pixel, these values are often referred to as channels.
+
+Now implement the other functions, we will give a few tips for some of these functions:
+- ```to_grayscale```: take the average of the three channels.
+- ```to_black_white```: use to_grayscale then make a threshold using opencv.
+- ```get_channel```: read the explanation in the previous paragraph.
+- ```rotate_nn```: this one is tricky, so we will give a little more detailed explanation. Think about this problem in terms of where a certain pixel in the rotated image comes from. Map each row and column in the output to the row and column in the input image that it comes from. It should be clear that when trying to figure out where a certain pixel comes from in the source image, this location might not necessarily be precisely on a row or column in the source image, therefore you need to round off to get an approximation to the nearest pixel, this is also referred to as [nearest neighbour interpolation](https://en.wikipedia.org/wiki/Nearest-neighbor_interpolation).
