@@ -35,7 +35,7 @@ The head referee is in charge of the game. The head referee makes the decisions 
 
 ## Assistant Referee
 
-###Responsibilities
+### Responsibilities
 Removing robots from the field in case of a foul/push or other 
 Turning around robots when they are returning to the field
 Pointing out possible violations of the rules to the head ref(for example: a robot leaving the field while the head referee is focussed on a different part of the game)
@@ -43,7 +43,7 @@ Pointing out possible violations of the rules to the head ref(for example: a rob
 ## GameController Operator
 
 
-###Responsibilities
+### Responsibilities
 - Penalize robots when the head refs makes a call.
 - Signal changes in game states
 - Inform assistant referees about ending time penalties
