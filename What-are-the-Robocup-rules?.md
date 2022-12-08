@@ -1,4 +1,4 @@
-This page gives an overview of the rules for the robocup.
+This page gives an overview of the rules for the RoboCup.
 
 # Set up
 - Field lines
