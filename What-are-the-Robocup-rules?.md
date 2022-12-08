@@ -8,6 +8,16 @@ This page gives an overview of the rules for the robocup.
 
 # Rules
 
+- Pushing
+- - Pushing penalty
+- - Foul penalty
+- Ball holding
+- Leaving the field
+- Penalty box
+- Field lines
+- Goal lines
+
+
 # Tasks
 
 ## Head Referee
