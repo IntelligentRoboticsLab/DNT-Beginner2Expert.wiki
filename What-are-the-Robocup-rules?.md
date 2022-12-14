@@ -4,6 +4,22 @@ This page gives an overview of the rules for the RoboCup.
 - Field lines
 - Where to place the robot
 - Game structure + Game states
+### Game states and Game Flow
+Robots hebben acht mogelijke states waar ze bij kunnen voor of tijdens een wedstijd. De chestbutton van de robot geeft per state een andere kleur aan, daaraan is snel te herkennen in welke state een robot staat.
+ 
+**Unstiff**. (blauw knipperende chestbutton) Om de robot veilig te verplaatsen. Als alle drie de headbuttons worden ingedrukt moet de robot in een veilige zithouding gaan zitten. Dit moet vanuit elke game-state bereikbaar zijn. Robots mogen in deze staat niet bewegen.
+
+**Initial**. (Chestbutton uit) Robots mogen na opstaan vrij bewegen. Als je nu kort de chestbutton indrukt, wordt de robot gepennelised. In deze state worden de robot op hun startposities neergezet. 
+
+**Ready**. (Chestbutton blauw) In de state lopen de robot naar hun positie op het veld. Hier hebben ze 45 seconden voor. De hoofdscheidsrechter mag dit eerder stoppen, als er geen beweging meer in zit.
+
+**Set**. (Chestbutton geel) Robots staan stil en wachten op het 'playing' signaal vanuit de gamecontroller.
+
+**Playing**. (Chestbuttion groen) Robots spelen voetbal. Een druk op de chestbutton zorgt dat ze penelised worden. 
+
+**Penelised**. (Chestbutton rood) Robots staan stil en en mogen op geen enkele manier bewegen.
+
+**Finished**. (Chestbutton uit) Wedstijd is afgelopen en robots moeten uit zichzelf gaan zitten.
 
 
 # Rules
