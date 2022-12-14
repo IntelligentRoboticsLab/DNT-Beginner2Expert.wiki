@@ -10,7 +10,7 @@ Channels:
 
 
 # Meetings
-During the year, there will be regular meetings where we will discuss events, talk about everybody's progress and work on the code. Once every two weeks there will be a normal meeting, while the meeting in the other week will be a stand-up. You are expected to attend meetings, and to notify the team leader when you cannot. Attendance at meetings will be taken. The purpose of this will be explained below. These meetings are hybrid, so you can also join them via Discord. If you do miss a meeting, you can always take a look at the [agenda items and meeting notes](https://drive.google.com/drive/u/0/folders/1FO89ugcke5PUUNMvKBY2aHNPsDXR0wMg).
+During the year, there will be regular meetings where we will discuss events, talk about everybody's progress and work on the code. Once every two weeks there will be a normal meeting, while the meeting in the other week will be a stand-up. You are expected to attend meetings, and to notify the team leader when you cannot. Attendance at meetings will be taken. The purpose of this will be explained below. These meetings are hybrid, so you can also join them via Discord. If you do miss a meeting, you can always take a look at the [agenda items and meeting notes](https://drive.google.com/drive/u/0/folders/0B0w2H_Z3UhAQNk45X1BzVmdNU28?resourcekey=0-gXjGL27-j7hwNkBSYw48Gg).
 
 _What is the deal with working days anyway?_
 
