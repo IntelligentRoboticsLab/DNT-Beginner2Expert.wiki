@@ -50,6 +50,7 @@ The head referee is in charge of the game. The head referee makes the decisions 
 
 
 ## Assistant Referee
+The assistant referee has the responsibilty of removing penelized robots from the field and turning them around when the GameController operator gives a signal. Apart from this the assistant referees exclusively have to listen too the head referee. 
 
 ### Responsibilities
 Removing robots from the field in case of a foul/push or other 
@@ -57,7 +58,7 @@ Turning around robots when they are returning to the field
 Pointing out possible violations of the rules to the head ref(for example: a robot leaving the field while the head referee is focussed on a different part of the game)
 
 ## GameController Operator
-
+The GameController operator is responsible for the GameController. The GameController is software controlling the states of the game and making sure that the robots are penelized when called by the Head Referee. This is done by using the GameController interface. 
 
 ### Responsibilities
 - Penalize robots when the head refs makes a call.
