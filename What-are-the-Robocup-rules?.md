@@ -5,8 +5,6 @@ This page gives an overview of the rules for the RoboCup.
 - Where to place the robot
 - Game structure + Game states
 ### Game states and Game Flow
-Robots hebben acht mogelijke states waar ze bij kunnen voor of tijdens een wedstijd. De chestbutton van de robot geeft per state een andere kleur aan, daaraan is snel te herkennen in welke state een robot staat.
-
 There are eight possible states for the robots in which the robots can be before and during the match. The current robot state is indicated by the color on the chestbutton, making it possible to quickly recognize the state of the robot. 
  
 **Unstiff**. (Blue blinking chestbutton) This state is used to safely move the robot. When all three touch sensors on top of the robot are pressed, the robot will safely sit down. This state has to be reachable from every other robot states. Robots are not allowed to move while they are in this state. 
