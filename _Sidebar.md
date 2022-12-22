@@ -13,6 +13,7 @@
   * [PATH](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu#path)
   * [Package manager](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu#package-manager)
   * [GIT](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Working-with-Ubuntu#git)
+* [Git](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Git)
 * [Python](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Programming-in-python)
   * [Concepts](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Programming-in-python#basic-programming-concepts)
   * [Assignments](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Programming-in-python#assignments)
