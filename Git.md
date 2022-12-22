@@ -1,4 +1,4 @@
-# GIT
+## Intro
 You are reading this guide on the wikipage for the DNT-Beginner2Expert repository on github. What does git do exactly? Git is a version control system, which means it keeps track of your files and any changes you make to them. We use git to keep track of changes in our code and you will need to use git when moving on to the next step in this guide. In this section we will give a short overview of how git works and how you can use git, for more information you can always visit the [docs](https://www.git-scm.com/docs). Before we continue, you need to set up git.
 
 ## Setting up git
