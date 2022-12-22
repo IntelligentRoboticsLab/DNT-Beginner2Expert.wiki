@@ -17,6 +17,7 @@
   * [Concepts](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Programming-in-python#basic-programming-concepts)
   * [Assignments](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Programming-in-python#assignments)
   * [Computer Vision](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Computer-Vision-Assignment)
+* [Rust](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/Rust)
 * [Robot usage](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/How-to-use-the-NAOv6-robot) 
   * Setting up DNT
   * [pyNaoqi Setup Guide](https://github.com/IntelligentRoboticsLab/DNT-Beginner2Expert/wiki/pyNaoqi-(and-dependecy)-Setup-Guide)
