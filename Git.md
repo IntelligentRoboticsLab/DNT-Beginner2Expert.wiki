@@ -272,7 +272,7 @@ After executing this command, you should now have a new directory in your curren
 ### .Gitignore and README.md
 When you open a new repository on github you get the option to add a README.md file and a .gitignore file. Besides in the code itself, documentation is often written in README.md. A README.md in the root of a project usually provides information about how to use the project install it as a package, etc. A .gitignore file is a file in which you can specify which files or directories you do not want tracked by git (this can be useful for credentials, log files, build files, etc, that should not be on git). For more information on the syntax take a look [here](https://git-scm.com/docs/gitignore).
 
-## GIT Naming conventions, issue tracking and workflow
+## GIT naming conventions, issue tracking and workflow
 TODO
 
 ### Useful GIT commands
