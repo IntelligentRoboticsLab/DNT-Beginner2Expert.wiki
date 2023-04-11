@@ -13,22 +13,44 @@ There are eight possible states for the robots in which the robots can be before
 
 **Ready**. (Chestbutton blue) This state allows the robot to walk to their own legal position for a kickoff or penalty. The robot will remain in this state for 45 seconds for a kickoff, 30 seconds for a penalty or untill the headreferee decides that there is no significant progression anymore. 
 
-**Set**. (Chestbutton yellow) In this state, the robots stop walking and wait for the kickoff or penalty kick. Illegally positioned robots will be penalized. Robots are allowed to move there heads or get up if they fell down, but if they move anyfurther they will be penelized. 
+**Set**. (Chestbutton yellow) In this state, the robots stop walking and wait for the kickoff or penalty kick. Illegally positioned robots will be penalized. Robots are allowed to move there heads or get up if they fell down, but if they move anyfurther they will be penalized. 
 
-**Playing**. (Chestbutton green) The robots will play soccer while in this state. They can also be penelized by quickly pressing the chestbutton.
+**Playing**. (Chestbutton green) The robots will play soccer while in this state. They can also be penalized by quickly pressing the chestbutton.
 
-**Penelised**. (Chestbutton red) When in this state, the robot is not allowed to move in any fashion. By quickly pressing the chestbutton, the robot will return to the play state.
+**penalized**. (Chestbutton red) When in this state, the robot is not allowed to move in any fashion. By quickly pressing the chestbutton, the robot will return to the play state.
 
 **Finished**. (Chestbutton off) The game is at halftime or finished and the robots. At this time the robots have to sit down. 
 
-
+Standard Removal penalty
 # Rules
-
+- Illegal position
+  - Before and during kick-off
+    - If a robot violates the positioning restrictions (Section 3.6 rulebook) at the set state
+    - Entering the opponents field before the ball is in play
+  - Own goal area
+    - At set and playing states there is a max of three players in their own goal area. If there are more than three the robots closest to the borders are penalized.
+  - Defender encroachment during free kick
+    - If the robot of the offending team does enter or not attempt to leave the 0.75m diameter around the ball, 'Illegal position <robot>' will be called
+  - Penalty area during penalty kick
+    - If a robot(except the keeper) enters the relevant penalty area during a penalty kick, 'Illegal position <robot>' will be called
+- Motion in set
+  - Robots may not enter the playing state while in set. When this happens 'Motion in set <robot>' will be called
+- Fallen or inactive robots
+  - Fallen
+    - A fallen robot which is unable to autonomously stand up within 2 attempts, or 3 if disturbed externally during the first two attempts, will be penalized and removed for 45 s when 'Fallen Robot <robot>' is called.
+  - Inactive
+    - A robot is inactive when it ceased activity for 10 seconds or has turned off. A robot is active when:
+       - The robot walks in any direction or turns
+       - The robot searches for the ball, or is looking at the ball.
 - Pushing
   - Pushing penalty
+    -
   - Foul penalty
 - Ball holding
+  - Ball holding is complex, refer to Section 4.8 of the SPL rulebook 2023
 - Leaving the field
+ - When a robot is outside of the field lines, 'Leaving the field <robot>' will be called.
+
 - Penalty box
 - Field lines
 - Goal lines
@@ -53,7 +75,7 @@ The head referee is in charge of the game. The head referee makes the decisions 
 The assistant referee has the responsibilty of removing penelized robots from the field and turning them around when the GameController operator gives a signal. Apart from this the assistant referees exclusively have to listen too the head referee. 
 
 ### Responsibilities
-- Removing robots from the field in case of a foul/push or other 
+- Removing robots from the field in case of a forbidden action or other 
 - Turning around robots when they are returning to the field
 - Pointing out possible violations of the rules to the head ref(for example: a robot leaving the field while the head referee is focussed on a different part of the game)
 
