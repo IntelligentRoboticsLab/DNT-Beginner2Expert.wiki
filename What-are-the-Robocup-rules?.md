@@ -43,9 +43,8 @@ Standard Removal penalty
        - The robot walks in any direction or turns
        - The robot searches for the ball, or is looking at the ball.
 - Pushing
+  - Pushing free kick
   - Pushing penalty
-    -
-  - Foul penalty
 - Ball holding
   - Ball holding is complex, refer to Section 4.8 of the SPL rulebook 2023
 - Leaving the field
