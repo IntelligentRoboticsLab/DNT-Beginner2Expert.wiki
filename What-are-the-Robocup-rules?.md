@@ -21,8 +21,8 @@ There are eight possible states for the robots in which the robots can be before
 
 **Finished**. (Chestbutton off) The game is at halftime or finished and the robots. At this time the robots have to sit down. 
 
-Standard Removal penalty
 # Rules
+##Standard Removal penalty
 - Illegal position
   - Before and during kick-off
     - If a robot violates the positioning restrictions (Section 3.6 rulebook) at the set state
